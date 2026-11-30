@@ -316,13 +316,21 @@ thermally limited machine while other work was running, and some include periods
 paused (the tables use active time); the cloud timings come from one instance type, and the CPU-hour
 totals are rough estimates.
 
-**Planned, not run: Alpöge's Lean proof of the Riemann hypothesis.** Levent Alpöge published a
-proof of RH and of GRH for Dirichlet L-functions as Lean code on 2026-11-20. Claude proposed
-checking it the way this project checks openai/math results: a challenge module that imports only
-Mathlib, Lean 4.37's `lake comparator --paranoid` (Lean's kernel plus five independent checkers)
-judging exports built with the
-project's own Lean 4.33.1, current nanoda builds, and a Lake cache of the build. It runs only if
-Neal approves it: [results/alpoge-rh-20261120/CHECK-PLAN.md](results/alpoge-rh-20261120/CHECK-PLAN.md).
+**Alpöge's Lean proof of the Riemann hypothesis: planned here, done elsewhere.** Levent Alpöge
+published a proof of RH and of GRH for Dirichlet L-functions as Lean code on 2026-11-20. Claude
+proposed checking it the way this project checks openai/math results: a challenge module that
+imports only Mathlib, `lake comparator --paranoid` (Lean's kernel plus five independent checkers),
+current nanoda builds, and a Lake cache of the build
+([results/alpoge-rh-20261120/CHECK-PLAN.md](results/alpoge-rh-20261120/CHECK-PLAN.md)). It was
+not run, because others did all of it within days, and the Lean and Mathlib communities
+[certified the proof](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/). To
+explore or check it, use one of these, each with Comparator set up and a build cache (a cache
+saves compile time but verifies nothing; to check the proof, build it from source):
+- [homeowmorphism/riemann-hypothesis-original](https://github.com/homeowmorphism/riemann-hypothesis-original):
+  the original 175,187-file release, unchanged.
+- [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis):
+  the community's maintained edition, based on Luke Sernau's shorter rewrite of about 300,000
+  lines.
 
 ## License
 
