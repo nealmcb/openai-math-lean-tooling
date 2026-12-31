@@ -22,8 +22,9 @@ Tiers, by what a declaration's STATEMENT closes over (its proof is not examined)
 
 Known limits, both of which make tier A too generous, so treat it as a shortlist to check
 and never as a verdict:
-  * `variable` binders are not followed. A statement may depend on a project-local type
-    through a variable declared earlier in the file, and this tool will not see it.
+  * `variable` binders are not followed into their types. A statement using one may depend
+    on a project-local type through it; `--clean` restricts to tier A declarations that use
+    no file-level variable at all, which is the shortlist worth reading.
   * a name only resolves as local if it is declared in a tree that was scanned. Pass the
     whole repository, not a subdirectory, or references to the rest of it look external.
 
@@ -48,6 +49,7 @@ DECL = re.compile(
     r"(theorem|lemma|def|abbrev|structure|class|inductive|instance)\s+([A-Za-z_][A-Za-z0-9_.'!?]*)",
     re.M)
 NAMESPACE = re.compile(r"^\s*namespace\s+([A-Za-z_][A-Za-z0-9_.']*)", re.M)
+VARIABLE = re.compile(r"^\s*variable\s*(.+)$", re.M)
 END = re.compile(r"^\s*end\b\s*([A-Za-z_][A-Za-z0-9_.']*)?", re.M)
 IDENT = re.compile(r"[A-Za-z_][A-Za-z0-9_.']*")
 KEYWORDS = {
@@ -95,6 +97,13 @@ def scan(trees):
                 events.append((m.start(), "end", m.group(1)))
             for m in DECL.finditer(raw):
                 events.append((m.start(), "decl", (m.group(1), m.group(2), m.end())))
+            # file-level `variable` binders: a statement using one may depend on a
+            # project-local type through it, which the reference scan cannot see
+            fvars = set()
+            for m in VARIABLE.finditer(raw):
+                head = m.group(1).split(":")[0]
+                fvars |= {t for t in IDENT.findall(head) if t not in KEYWORDS}
+
             events.sort(key=lambda e: e[0])
             stack = []
             for pos, kind, payload in events:
@@ -105,6 +114,8 @@ def scan(trees):
                         stack.pop()
                 else:
                     dkind, short, body_start = payload
+                    # `theorem Foo.{u} ...` is a universe annotation, not part of the name
+                    short = short.rstrip(".")
                     full = ".".join(stack + [short]) if stack else short
                     nxt = raw.find("\n\n", body_start)
                     body = raw[body_start: nxt if nxt > 0 else body_start + 4000]
@@ -116,6 +127,7 @@ def scan(trees):
                         order.append(full)
                     decls[full] = {"file": str(path), "kind": dkind, "short": short,
                                    "ns": list(stack),
+                                   "vars": sorted(refs & fvars),
                                    "statement": " ".join(stmt.split())[:400], "refs": refs}
     return decls, order
 
@@ -189,6 +201,8 @@ def main(argv=None):
     ap.add_argument("--opaque", default="",
                     help="comma-separated names whose dependents are tier C")
     ap.add_argument("--tier", help="only print this tier (A, B or C)")
+    ap.add_argument("--clean", action="store_true",
+                    help="tier A only, and only statements using no file-level variable")
     ap.add_argument("--grep", help="only declarations whose name or statement matches this regex")
     ap.add_argument("--limit", type=int, default=40, help="how many to print (default 40)")
     ap.add_argument("--csv", help="write every declaration and its tier to this CSV")
@@ -204,9 +218,14 @@ def main(argv=None):
     print(f"declarations {len(decls)}  |  tier A {counts['A']}  tier B {counts['B']}  "
           f"tier C {counts['C']}", file=sys.stderr)
 
+    clean = [f for f in order if tier[f] == "A" and not decls[f]["vars"]]
+    print(f"of tier A, {len(clean)} use no file-level variable", file=sys.stderr)
+
     pat = re.compile(a.grep, re.I) if a.grep else None
     shown = 0
     for full in order:
+        if a.clean and (tier[full] != "A" or decls[full]["vars"]):
+            continue
         if a.tier and tier[full] != a.tier.upper():
             continue
         if pat and not (pat.search(full) or pat.search(decls[full]["statement"])):
@@ -221,11 +240,11 @@ def main(argv=None):
     if a.csv:
         with open(a.csv, "w", newline="") as fh:
             w = csv.writer(fh)
-            w.writerow(["tier", "kind", "name", "file", "local_deps", "statement"])
+            w.writerow(["tier", "kind", "name", "file", "local_deps", "file_vars", "statement"])
             for full in order:
                 d = decls[full]
                 w.writerow([tier[full], d["kind"], full, d["file"],
-                            len(local[full]), d["statement"]])
+                            len(local[full]), " ".join(d["vars"]), d["statement"]])
         print(f"wrote {a.csv}", file=sys.stderr)
     return 0
 

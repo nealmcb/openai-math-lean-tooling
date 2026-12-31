@@ -1,0 +1,535 @@
+name,kind,file,statement
+AbcFoundations.Diagonal.F2,abbrev,AbcConjecture/Foundations/DiagonalArgument/RatedStatements.lean,:= ZMod 2
+AbcFoundations.FiniteEntropy.card_pos_of_elem,theorem,AbcConjecture/Foundations/HadamardValuedLattices/Entropy.lean,(ω : Ω) : (0 : ℝ) < Fintype.card Ω
+AbcFoundations.JetTheory.card_inv_ne,theorem,AbcConjecture/Foundations/JetTheory/OrthogonalCopies/PowerFunctional.lean,: (Fintype.card ι : ℝ≥0)⁻¹ ≠ 0
+card_mul_le,theorem,AbcConjecture/Foundations/WittJets/LengthDimension/GeneratorCell/BoxLengths.lean,: 100 * Fintype.card (WittPolynomials.Var dep) * S.P.ε + 100 * S.P.ε ≤ 1
+card_mul_nonneg,theorem,AbcConjecture/Foundations/WittJets/LengthDimension/GeneratorCell/BoxLengths.lean,: 0 ≤ Fintype.card (WittPolynomials.Var dep) * S.P.ε
+AbcFoundations.WittJets.AutomorphicFormDictionary.MirrorLengths.card_mul_,theorem,AbcConjecture/Foundations/WittJets/LengthDimension/MirrorLengths/GeneratorCellImage.lean,Δ_le : Fintype.card (WittPolynomials.Var dep) * S.P.Δ ≤ S.P.N / 100
+AbcNumberFields.DegreeFree.PartitionModelExtensionParty.card_pos,theorem,AbcConjecture/NumberFields/AllDegrees/FieldExtension/WordLaws.lean,: (0 : ℝ) < Fintype.card (Fin (finrank ℚ 𝔽))
+frobeniusDescentOf,theorem,AbcConjecture/NumberFields/Elimination/FrobeniusDescent.lean,: FrobeniusDescentOf
+W.F,abbrev,AbcConjecture/Preliminaries/Tensor/FieldOfTwoElements/Crossing.lean,:= ZMod 2
+SpectralPoints.BitonicSorter.z11,lemma,AbcConjecture/Preliminaries/Tensor/SpectralPoints/BitonicSortingNetwork.lean,: (1 + 1 : ZMod 2) = 0
+IsogenyEstimate.TranscendenceArgument.LegendreUniformisation.riemannZeta_six_eq,lemma,AbelianVarieties/IsogenyEstimate/IsogenyEstimate/Uniformisation/Existence.lean,: riemannZeta 6 = (π : ℂ) ^ 6 / 945
+Five.ArithmeticLemmas.inertiaField,theorem,AbelianVarieties/ThetaFunctions/Ramification/InertiaField.lean,: InertiaField
+AlgebraicCurve.Place.heightOneSpectrum,def,AlgebraicGeometry/CurvesAndAbelianSchemes/Definitions/AlgebraicCurve/DivisorClassGroup.lean,: HeightOneSpectrum v.toValuationSubring := IsDiscreteValuationRing.maximalIdeal _
+AlgebraicClosure.Rat.isGalois,instance,AlgebraicGeometry/CurvesAndAbelianSchemes/Definitions/GaloisRepresentation/RationalAbsoluteGaloisGroup.lean,: @IsGalois ℚ _ (AlgebraicClosure ℚ) _ DivisionRing.toRatAlgebra := @IsAlgClosure.isGalois ℚ (AlgebraicClosure ℚ) _ _ (AlgebraicClosure.instAlgebra ℚ) _ _
+reduceBivariateMod,def,AlgebraicGeometry/CurvesAndAbelianSchemes/Definitions/ModularCurve/KroneckerReduction.lean,(ℓ : ℕ) : Polynomial (Polynomial ℤ) →+* Polynomial (Polynomial (ZMod ℓ)) := Polynomial.mapRingHom (Polynomial.mapRingHom (Int.castRingHom (ZMod ℓ)))
+FermatProofs.S_AlgebraicCurve_Place_ord_ofHeightOneSpectrum_ne_zero_iff.AlgebraicCurve.Place._root_.AlgebraicCurve.Place.adicValuation_valuationSubring,theorem,AlgebraicGeometry/CurvesAndAbelianSchemes/Proofs/Places/OrderAtHeightOnePrime.lean,: v.adicValuation.valuationSubring = v.toValuationSubring
+FermatProofs.S_AlgebraicCurve_Place_isEquiv_adicValuation_ofHeightOneSpectrum.AlgebraicCurve.Place._root_.AlgebraicCurve.Place.adicValuation_valuationSubring,theorem,AlgebraicGeometry/CurvesAndAbelianSchemes/Proofs/Places/ValuationEquivHeightOneSpectrum.lean,: v.adicValuation.valuationSubring = v.toValuationSubring
+FermatProofs.S_AlgebraicCurve_RationalFunctionField_finite_setOf_ord_ne_zero.AlgebraicCurve.Place._root_.AlgebraicCurve.Place.adicValuation_valuationSubring',theorem,AlgebraicGeometry/CurvesAndAbelianSchemes/Theorems/Curves/RationalFunctionField/FiniteZerosAndPoles.lean,: v.adicValuation.valuationSubring = v.toValuationSubring
+FermatProofs.S_AlgebraicCurve_RationalFunctionField_finite_setOf_ord_ne_zero.AlgebraicCurve.Place._root_.AlgebraicCurve.Place.adicValuation_isRankOneDiscrete',theorem,AlgebraicGeometry/CurvesAndAbelianSchemes/Theorems/Curves/RationalFunctionField/FiniteZerosAndPoles.lean,: v.adicValuation.IsRankOneDiscrete
+FermatProofs.S_AlgebraicCurve_RationalFunctionField_exists_forall_ne_ofHeightOneSpectrum.AlgebraicCurve.Place._root_.AlgebraicCurve.Place.adicValuation_valuationSubring',theorem,AlgebraicGeometry/CurvesAndAbelianSchemes/Theorems/Curves/RationalFunctionField/NonfinitePlaceExistence.lean,: v.adicValuation.valuationSubring = v.toValuationSubring
+FermatProofs.S_AlgebraicCurve_RationalFunctionField_exists_forall_ne_ofHeightOneSpectrum.AlgebraicCurve.Place.adicValuation_isRankOneDiscrete',theorem,AlgebraicGeometry/CurvesAndAbelianSchemes/Theorems/Curves/RationalFunctionField/NonfinitePlaceExistence.lean,: v.adicValuation.IsRankOneDiscrete
+FermatProofs.S_AlgebraicCurve_RationalFunctionField_subsingleton_setOf_forall_ne_ofHeightOneSpectrum.AlgebraicCurve.Place._root_.AlgebraicCurve.Place.adicValuation_valuationSubring',theorem,AlgebraicGeometry/CurvesAndAbelianSchemes/Theorems/Curves/RationalFunctionField/NonfinitePlaceUniqueness.lean,: v.adicValuation.valuationSubring = v.toValuationSubring
+FermatProofs.S_AlgebraicCurve_RationalFunctionField_subsingleton_setOf_forall_ne_ofHeightOneSpectrum.AlgebraicCurve.Place._root_.AlgebraicCurve.Place.adicValuation_isRankOneDiscrete',theorem,AlgebraicGeometry/CurvesAndAbelianSchemes/Theorems/Curves/RationalFunctionField/NonfinitePlaceUniqueness.lean,: v.adicValuation.IsRankOneDiscrete
+FermatProofs.S_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_algEquivZeroCut_of_isAlgClosed.nonempty_twoAffineOpenCover,theorem,AlgebraicGeometry/CurvesAndAbelianSchemes/Theorems/Curves/RelativePicard/RepresentabilityAlgebraicallyClosed.lean,: Nonempty C.TwoAffineOpenCover
+ChartData.compactSpace_ambientProduct,instance,AlgebraicGeometry/CurvesAndAbelianSchemes/Theorems/Schemes/Proper/ChowLemma.lean,: CompactSpace D.XP := by haveI := D.isNoetherian_X infer_instance
+FermatProofs.S_ValuationSubring_exists_ideal_ringOfIntegers_inertia_eq_map_restrictNormalHom_of_isGalois.B6Inertia.instAlgebraIsIntegral_rat,instance,AlgebraicGeometry/CurvesAndAbelianSchemes/Theorems/Valuations/DecompositionInertia/InertiaFieldDiscreteValuation.lean,: Algebra.IsIntegral ℚ (AlgebraicClosure ℚ) := Algebra.isAlgebraic_iff_isIntegral.mp inferInstance
+almostPurity_of_kummer_unramified_inertia,theorem,AnabelianGeometry/AbsoluteGrothendieckConjecture/GaussFields/AlmostPurity/FromKummerStep.lean,(apply_eq_root_pow_mul : almostPurityKummerStep) (hUn : unramifiedGeneratorExists) (hVal : galoisValueGroupEq) (hCh : inertiaRadicalTowerExists) : almostPurityLemma
+AbsoluteGrothendieck.LocalLinesDensityOne.LineInertia.decomposition_surjective_at_rational_point,theorem,AnabelianGeometry/AbsoluteGrothendieckConjecture/MarkedLineExtensions/LineInertia/DecompositionAtPoint.lean,: Dec_Cut
+GmDat.cappedData_compactSpace,instance,AnabelianGeometry/AbsoluteGrothendieckConjecture/WeakMarkings/CrossedProducts/Towers/CappedGroups/Data.lean,: CompactSpace D.U := isCompact_iff_compactSpace.1 (Subgroup.isClosed_of_isOpen _ D.hU).isCompact
+AbsoluteGrothendieck.ProfiniteSurfaceGroupLocal.ProLQuotients.isPGroup_multiplicative_zmod_prime,theorem,AnabelianGeometry/AbsoluteGrothendieckConjecture/ProfiniteSurfaceGroup/ProLQuotients/Characters.lean,(l : ℕ) [Fact l.Prime] : IsPGroup l (Multiplicative (ZMod l))
+AbsoluteGrothendieck.ProfiniteSurfaceGroupLocal.ProLQuotients.gr_card_A,theorem,AnabelianGeometry/AbsoluteGrothendieckConjecture/ProfiniteSurfaceGroup/ProLQuotients/CocycleCount.lean,(l : ℕ) : Nat.card (Multiplicative (ZMod l)) = l
+AbsoluteGrothendieck.PuncturedLineGroup.In.in_inertiaAtInfty,theorem,AnabelianGeometry/AbsoluteGrothendieckConjecture/PuncturedLine/Inertia/MonodromyAtInfinity.lean,: LargeCircleInertiaAtInfinity
+AbsoluteGrothendieck.ResiduesAndForms.C.AlmostPurity.ratFuncZModTwo,abbrev,AnabelianGeometry/AbsoluteGrothendieckConjecture/ResiduesAndForms/Foundations/AlmostPurity/PerfectClosureValuation.lean,: Type := RatFunc (ZMod 2)
+AbsoluteGrothendieck.ResiduesAndForms.C.Odd.twoFive,def,AnabelianGeometry/AbsoluteGrothendieckConjecture/ResiduesAndForms/Foundations/OddAdditiveFunction/Statement.lean,": (ZMod 5)ˣ := ⟨2, 3, by decide, by decide⟩"
+AbsoluteGrothendieck.ResiduesAndForms.C.Res.existsUniqueExtendsRatFuncDeriv_holds,theorem,AnabelianGeometry/AbsoluteGrothendieckConjecture/ResiduesAndForms/Foundations/Statements.lean,: AbsoluteGrothendieck.ResiduesAndForms.C.Res.existsUniqueExtendsRatFuncDeriv
+AbsoluteGrothendieck.algClosureZModFive,abbrev,AnabelianGeometry/AbsoluteGrothendieckConjecture/TateDecomposition/Example.lean,: Type := AlgebraicClosure (ZMod 5)
+AbsoluteGrothendieck.CrossedProductTowers.GM.GmDat.cappedData_compactSpace,instance,AnabelianGeometry/AbsoluteGrothendieckConjecture/TowersAndLogarithmicForms/CappedGroup/Defs.lean,: CompactSpace D.U := isCompact_iff_compactSpace.1 (Subgroup.isClosed_of_isOpen _ D.hU).isCompact
+AbsoluteGrothendieck.TowerFormsPoints.KY.trdegOneIsFunctionField_holds,theorem,AnabelianGeometry/AbsoluteGrothendieckConjecture/TowersToLine/CuspClasses/ValuationExtension.lean,: ComponentSums.trdegOneIsFunctionField
+AbsoluteGrothendieck.CrossedProductExtension.CrossedProductTowers.GM.GmDatAtEveryPrime.cappedData_compactSpace,instance,AnabelianGeometry/AtEveryPrime/AbsoluteGrothendieckConjecture/NonsplitLocalTheorem/Towers/CappedGroups/Defs.lean,: CompactSpace D.U := isCompact_iff_compactSpace.1 (Subgroup.isClosed_of_isOpen _ D.hU).isCompact
+AbsoluteGrothendieck.CrossedProductTowers.GM.GmDatAtEveryPrime.cappedData_compactSpace,instance,AnabelianGeometry/AtEveryPrime/AbsoluteGrothendieckConjecture/TowersAndLogarithmicForms/CappedGroup/Defs.lean,: CompactSpace D.U := isCompact_iff_compactSpace.1 (Subgroup.isClosed_of_isOpen _ D.hU).isCompact
+AbsoluteGrothendieck.WeakMarkings.U.CrossedProductTowers.GM.GmDatAtEveryPrime.cappedData_compactSpace,instance,AnabelianGeometry/AtEveryPrime/AbsoluteGrothendieckConjecture/WeakMarkings/CrossedProducts/Towers/CappedGroups/Data.lean,: CompactSpace D.U := isCompact_iff_compactSpace.1 (Subgroup.isClosed_of_isOpen _ D.hU).isCompact
+MainClauses.AnabelianReciprocity.Tower.Crowell.instCompactSpaceSubtypeForallFinRankIwasawaMemSubmoduleCycles,instance,AnabelianGeometry/CoveringTowers/Crowell/Topology.lean,: CompactSpace K.cycles := have := K.isFree isCompact_iff_compactSpace.1 (Iwasawa.isClosed_submodule K.cycles).isCompact
+MainClauses.AnabelianReciprocity.Tower.Crowell.instCompactSpaceModule,instance,AnabelianGeometry/CoveringTowers/Crowell/Topology.lean,: CompactSpace K.module := K.mkQ_surjective.compactSpace continuous_quot_mk
+MainClauses.AnabelianReciprocity.Tower.Cover.compactSpace,instance,AnabelianGeometry/CoveringTowers/Profinite/Cover.lean,: CompactSpace U.subgroup := compactSpace_of_isClosed U.isClosed
+MainClauses.AnabelianReciprocity.Tower.Cover.compactSpace_normalizer,instance,AnabelianGeometry/CoveringTowers/Profinite/Cover.lean,: CompactSpace U.normalizer := compactSpace_of_isClosed (Subgroup.isClosed_of_isOpen _ U.isOpen_normalizer)
+PadicSections.G.FrobeniusGroupData.q,def,AnabelianGeometry/Foundations/Adeles/NonabelianHondaTate/GroupData.lean,: ℕ := V.p ^ V.f
+PadicSections.G.groupRingLogarithm_exists,theorem,AnabelianGeometry/Foundations/Algebra/GroupRingLogarithm/Existence.lean,: PadicSections.G.FunctionFieldLanglands.GroupRingUnramifiedFrobenius.G1
+PadicSections.G.co_holds,theorem,AnabelianGeometry/Foundations/Algebra/GroupRingLogarithm/FiniteDifferences.lean,₂ : PadicSections.G.FunctionFieldLanglands.GroupRingUnramifiedFrobenius.ColouringsInRing
+PadicSections.G.g2_holds,theorem,AnabelianGeometry/Foundations/Algebra/GroupRingLogarithm/Part02.lean,₂ : PadicSections.G.FunctionFieldLanglands.GroupRingUnramifiedFrobenius.G2
+PadicSections.G.groupRingLogarithm_lemma_holds,theorem,AnabelianGeometry/Foundations/Algebra/GroupRingLogarithm/Part04.lean,: PadicSections.G.FunctionFieldLanglands.GroupRingUnramifiedFrobenius.G4
+PadicSections.G.g3_holds,theorem,AnabelianGeometry/Foundations/Algebra/GroupRingLogarithm/UnitFactorization.lean,₂ : PadicSections.G.FunctionFieldLanglands.GroupRingUnramifiedFrobenius.G3
+PadicSections.G.groupRingUnits_holds,theorem,AnabelianGeometry/Foundations/Algebra/GroupRingUnits/Main.lean,: PadicSections.G.FunctionFieldLanglands.GroupRingUnramifiedFrobenius.GroupRingUnitsOnProduct
+PadicSections.G.groupRingUnits_implication_holds,theorem,AnabelianGeometry/Foundations/Algebra/GroupRingUnits/Reduction.lean,: PadicSections.G.FunctionFieldLanglands.GroupRingUnramifiedFrobenius.GroupRingUnitsImplication
+PadicSections.G.mg_holds,theorem,AnabelianGeometry/Foundations/Algebra/MagnusExpansion/Main.lean,₃ : PadicSections.G.FunctionFieldLanglands.GroupRingUnramifiedFrobenius.MagnusExpansionExists
+PadicSections.G.MarkedProTwoPresentation.Z2,abbrev,AnabelianGeometry/Foundations/Algebra/PowerSeriesCharts/Generators.lean,: Type := ZMod 2
+PadicSections.G.Hzk.WittQuotientFinite.W_finite,theorem,AnabelianGeometry/Foundations/Algebra/PsiOperator/CoefficientRingFinite.lean,(hX : X.IsFrobeniusLevelData) : Finite X.Wk
+PadicSections.G.Hzk.PAdicIdealPowers.pk_pow_kappa_eq_zero,theorem,AnabelianGeometry/Foundations/Algebra/PsiOperator/FrobeniusOnPowers.lean,(hX : X.IsFrobeniusLevelData) : X.pk ^ X.κ = 0
+PadicSections.G.Hzk.PAdicIdealPowers.one_le,theorem,AnabelianGeometry/Foundations/Algebra/PsiOperator/FrobeniusOnPowers.lean,(hX : X.IsFrobeniusLevelData) : 1 ≤ X.κ
+PadicSections.G.Hzk.PAdicIdealPowers.maxI,theorem,AnabelianGeometry/Foundations/Algebra/PsiOperator/FrobeniusOnPowers.lean,(hX : X.IsFrobeniusLevelData) : IsLocalRing.maximalIdeal X.Wk = Ideal.span {X.pk}
+PadicSections.G.Hzk.PAdicIdealPowers.finite_residue_field,theorem,AnabelianGeometry/Foundations/Algebra/PsiOperator/FrobeniusOnPowers.lean,(hX : X.IsFrobeniusLevelData) : Finite X.k
+PadicSections.G.Hzk.PAdicIdealPowers.charP_residue_field,theorem,AnabelianGeometry/Foundations/Algebra/PsiOperator/FrobeniusOnPowers.lean,(hX : X.IsFrobeniusLevelData) : CharP X.k X.p
+PadicSections.G.Hzk.PAdicIdealPowers.prime,theorem,AnabelianGeometry/Foundations/Algebra/PsiOperator/FrobeniusOnPowers.lean,(hX : X.IsFrobeniusLevelData) : X.p.Prime
+PadicSections.G.Hzk.PAdicIdealPowers.si_y_eq_y_pow_q,theorem,AnabelianGeometry/Foundations/Algebra/PsiOperator/FrobeniusOnPowers.lean,(hX : X.IsFrobeniusLevelData) : X.Dt.si X.Dt.y = X.Dt.y ^ X.q
+PadicSections.G.Hzk.PAdicIdealPowers.pA_pow_kappa_eq_bot,theorem,AnabelianGeometry/Foundations/Algebra/PsiOperator/FrobeniusOnPowers.lean,(hX : X.IsFrobeniusLevelData) : X.pA ^ X.κ = ⊥
+PadicSections.G.Hzk.PAdicIdealPowers.natCast_prime_mem_ideal,theorem,AnabelianGeometry/Foundations/Algebra/PsiOperator/FrobeniusOnPowers.lean,(hX : X.IsFrobeniusLevelData) : ((X.p : ℕ) : X.A) ∈ X.pA
+PadicSections.G.Hzk.PsiIterateDenominator.y_unit,theorem,AnabelianGeometry/Foundations/Algebra/PsiOperator/ThetaSurjective.lean,(hX : X.IsFrobeniusLevelData) : IsUnit X.Dt.y
+PadicSections.G.Hzk.PsiIterateDenominator.q_two,theorem,AnabelianGeometry/Foundations/Algebra/PsiOperator/ThetaSurjective.lean,(hX : X.IsFrobeniusLevelData) : 2 ≤ X.q
+PadicSections.G.Hzk.MonicDenominatorReduction.D0_monic,theorem,AnabelianGeometry/Foundations/Algebra/PsiTorsion/SpanReduction.lean,(hX : X.IsFrobeniusLevelData) : X.D0.Monic
+PadicSections.G.Hzk.FrobeniusLevelData.one_le_level_of_isFrobeniusLevelData,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/Basic.lean,(hX : X.IsFrobeniusLevelData) : 1 ≤ X.κ
+PadicSections.G.Hzk.FrobeniusLevelData.maximalIdeal_eq_span_of_isFrobeniusLevelData,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/Basic.lean,(hX : X.IsFrobeniusLevelData) : IsLocalRing.maximalIdeal X.Wk = Ideal.span {X.pk}
+PadicSections.G.Hzk.FrobeniusLevelData.pow_level_eq_zero_of_isFrobeniusLevelData,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/Basic.lean,(hX : X.IsFrobeniusLevelData) : X.pk ^ X.κ = 0
+PadicSections.G.Hzk.FrobeniusLevelData.finite_of_isFrobeniusLevelData,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/Basic.lean,(hX : X.IsFrobeniusLevelData) : Finite X.k
+PadicSections.G.Hzk.FrobeniusLevelData.charP_of_isFrobeniusLevelData,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/Basic.lean,(hX : X.IsFrobeniusLevelData) : CharP X.k X.p
+PadicSections.G.Hzk.FrobeniusLevelData.prime_of_isFrobeniusLevelData,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/Basic.lean,(hX : X.IsFrobeniusLevelData) : X.p.Prime
+PadicSections.G.Hzk.FrobeniusLevelData.isUnit_y,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/Basic.lean,(hX : X.IsFrobeniusLevelData) : IsUnit X.Dt.y
+PadicSections.G.Hzk.FrobeniusLevelData.frobeniusLift_y,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/Basic.lean,(hX : X.IsFrobeniusLevelData) : X.Dt.si X.Dt.y = X.Dt.y ^ X.q
+PadicSections.G.Hzk.FrobeniusLevelData.ker_reduction_of_isFrobeniusLevelData,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/Basic.lean,(hX : X.IsFrobeniusLevelData) : RingHom.ker X.red = X.pA
+PadicSections.G.Hzk.FrobeniusLevelData.finiteDimensional_of_isFrobeniusLevelData,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/Basic.lean,(hX : X.IsFrobeniusLevelData) : FiniteDimensional X.K0 X.K
+PadicSections.G.Hzk.FrobeniusLevelData.isGalois_of_isFrobeniusLevelData,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/Basic.lean,(hX : X.IsFrobeniusLevelData) : IsGalois X.K0 X.K
+PadicSections.G.Hzk.FrobeniusLevelData.monic_of_isFrobeniusLevelData,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/Basic.lean,(hX : X.IsFrobeniusLevelData) : X.D0.Monic
+PadicSections.G.Hzk.FrobeniusLevelData.isUnit_coeff_zero_of_isFrobeniusLevelData,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/Basic.lean,(hX : X.IsFrobeniusLevelData) : IsUnit (X.D0.coeff 0)
+PadicSections.G.Hzk.FrobeniusLevelData.h_index_coe_eq_y_pow,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/Basic.lean,(hX : X.IsFrobeniusLevelData) : (X.h X.ist : X.A) = X.Dt.y ^ (X.p ^ X.b)
+PadicSections.G.Hzk.FrobeniusLevelData.finite_levelGaloisGroup,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/CommonDenominator.lean,(hX : X.IsFrobeniusLevelData) : Finite X.LevelGaloisGroup
+PadicSections.G.Hzk.FrobeniusLevelData.one_mem_scaling_subgroup,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/CommonDenominator.lean,: (1 : X.LevelGaloisGroup) ∈ X.DeP
+PadicSections.G.Hzk.FrobeniusLevelData.frobeniusLevelData_one_lt_q,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/ConjugateClasses.lean,(hX : X.IsFrobeniusLevelData) : 1 < X.q
+PadicSections.G.Hzk.FrobeniusLevelData.LocalizationAtP,abbrev,AnabelianGeometry/Foundations/Algebra/SaturatedModules/LocalizationAtPrime.lean,(hX : X.IsFrobeniusLevelData) : Type := Localization (X.PrimeComplP hX)
+PadicSections.G.Hzk.FrobeniusLevelData.primeComplP_le_nonZeroDivisors,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/LocalizationAtPrime.lean,(hX : X.IsFrobeniusLevelData) : X.PrimeComplP hX ≤ nonZeroDivisors X.A
+PadicSections.G.Hzk.FrobeniusLevelData.algebraMap_localizationAtP_injective,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/LocalizationAtPrime.lean,(hX : X.IsFrobeniusLevelData) : Function.Injective (algebraMap X.A (X.LocalizationAtP hX))
+PadicSections.G.Hzk.FrobeniusLevelData.flat_localizationAtP,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/LocalizationAtPrime.lean,(hX : X.IsFrobeniusLevelData) : Module.Flat X.Wk (X.LocalizationAtP hX)
+PadicSections.G.Hzk.FrobeniusLevelData.isMaximal_span_p_localizationAtP,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/LocalizationAtPrime.lean,(hX : X.IsFrobeniusLevelData) : (Ideal.span {algebraMap X.Wk (X.LocalizationAtP hX) X.pk}).IsMaximal
+PadicSections.G.Hzk.FrobeniusLevelData.frobeniusLevelData_p_dvd_q,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/MonomialReduction.lean,(hX : X.IsFrobeniusLevelData) : X.p ∣ X.q
+PadicSections.G.Hzk.FrobeniusLevelData.isPrime_ideal_of_isFrobeniusLevelData,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/PrimitivePolynomials.lean,(hX : X.IsFrobeniusLevelData) : X.pA.IsPrime
+PadicSections.G.Hzk.FrobeniusLevelData.Dy_map_one,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/PrimitivePolynomials.lean,: X.EvalAtCoordinate 1 = 1
+PadicSections.G.Hzk.FrobeniusLevelData.Dy_X_eq_y,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/PrimitivePolynomials.lean,: X.EvalAtCoordinate Polynomial.X = X.Dt.y
+PadicSections.G.Hzk.FrobeniusLevelData.transcendental_red_coordinate,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/PrimitivePolynomials.lean,(hX : X.IsFrobeniusLevelData) : Transcendental X.k (X.red X.Dt.y)
+PadicSections.G.Hzk.FrobeniusLevelData.y_mul_yInverse,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/PsiLemmas.lean,(hX : X.IsFrobeniusLevelData) : X.Dt.y * X.YInverse hX = 1
+PadicSections.G.Hzk.FrobeniusLevelData.si_yInverse_eq_pow_q,theorem,AnabelianGeometry/Foundations/Algebra/SaturatedModules/PsiLemmas.lean,(hX : X.Dt.si X.Dt.y = X.Dt.y ^ X.q) (hX' : X.IsFrobeniusLevelData) : X.Dt.si (X.YInverse hX') = X.YInverse hX' ^ X.q
+PadicSections.G.Hzk.FrobeniusLevelData.H_index_eq_y_pow_mul,theorem,AnabelianGeometry/Foundations/Algebra/ThetaFixedVectors/FrobeniusLift.lean,₂ (hX : X.IsFrobeniusLevelData) : X.H X.ist = X.Dt.y ^ (X.p ^ X.b * X.q ^ (X.κ - 1))
+PadicSections.G.Hzk.FrobeniusLevelData.finite_scalingGalois,theorem,AnabelianGeometry/Foundations/Algebra/ThetaFixedVectors/GroupRingLinearity.lean,(hX : X.IsFrobeniusLevelData) : Finite X.DeP
+PadicSections.G.FactsSiCong.sicong_holds,theorem,AnabelianGeometry/Foundations/Algebra/WittLift/Congruence.lean,: FrobeniusLiftCongruence
+PadicSections.G.FunctionFieldLanglands.B2.sequence_lemma_one_holds,theorem,AnabelianGeometry/Foundations/Analysis/SequenceLemmas/Part01.lean,: DoubleCosetMass.EventuallyPeriodicSeriesProperty
+PadicSections.G.FunctionFieldLanglands.B2.sequence_lemma_two_holds,theorem,AnabelianGeometry/Foundations/Analysis/SequenceLemmas/Part02.lean,: DoubleCosetMass.RootBoundOfPowerSumBound₂
+PadicSections.G.FunctionFieldLanglands.ConstantExtensionBaseChange.constantExtension_reciprocity_of_productFormula,theorem,AnabelianGeometry/Foundations/Assembly/BaseChange/Reciprocity.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.Rec → PadicSections.G.FunctionFieldLanglands.ConstantExtensionBaseChange.Rec
+PadicSections.G.FunctionFieldLanglands.B2.weilDifferential_property_holds,theorem,AnabelianGeometry/Foundations/Assembly/CuspFormsGLn/Part09.lean,: FunctionFieldLFunctionRoots.WeilDifferentialExists
+PadicSections.G.FunctionFieldLanglands.B2.hrs_holds,theorem,AnabelianGeometry/Foundations/Assembly/CuspFormsGLn/Part09.lean,: PadicSections.G.FunctionFieldLanglands.RankinSelbergForAll
+PadicSections.G.FunctionFieldLanglands.B2.orthogonality_property_holds,theorem,AnabelianGeometry/Foundations/Assembly/CuspFormsGLn/Part09.lean,: PadicSections.G.FunctionFieldLanglands.HOrth2
+PadicSections.G.FunctionFieldLanglands.B2.hClo_holds,theorem,AnabelianGeometry/Foundations/Assembly/CuspFormsGLn/Part09.lean,: PadicSections.G.FunctionFieldLanglands.CuspidalClosureForAll
+PadicSections.G.ImplicationsPart07.functionFieldBaseChange_holds,theorem,AnabelianGeometry/Foundations/Assembly/Implications/Part07.lean,₂ : PadicSections.G.FunctionFieldLFunctionRoots₂.FunctionFieldBaseChange₂
+PadicSections.G.ImplicationsPart07.lFunctionRoots_aux_one,theorem,AnabelianGeometry/Foundations/Assembly/Implications/Part07.lean,: PadicSections.G.FunctionFieldLFunctionRoots₂.ReductionLevelClassProperty
+PadicSections.G.ImplicationsPart07.lFunctionRoots_aux_two,theorem,AnabelianGeometry/Foundations/Assembly/Implications/Part07.lean,: PadicSections.G.FunctionFieldLFunctionRoots₂.PicardDivisibilityPointCriterion
+PadicSections.G.ImplicationsPart07.lFunctionRoots_aux_of_norm,theorem,AnabelianGeometry/Foundations/Assembly/Implications/Part07.lean,(hnormReduction : PadicSections.G.FunctionFieldLFunctionRoots₂.ConstantReductionExists₂) (hnormGeneral : PadicSections.G.FunctionFieldLFunctionRoots₂.GenericConstantReduction) : PadicSections.G.FunctionFieldLFunctionRoots₂.PDv
+PadicSections.G.ImplicationsPart07.curvesInThetaJacobian_aux_2,theorem,AnabelianGeometry/Foundations/Assembly/Implications/Part07.lean,: PadicSections.G.Mv.FunctionFieldRiemannHurwitz
+PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.tm_holds,theorem,AnabelianGeometry/Foundations/Assembly/UnramifiedCorrespondence/ChebotarevOnCurves.lean,₅ : LocalSystemEquidistribution.TM
+PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.nrm_holds,theorem,AnabelianGeometry/Foundations/Assembly/UnramifiedCorrespondence/ChebotarevOnCurves.lean,: LocalSystemEquidistribution.Nrm
+PadicSections.G.FunctionFieldLanglands.ConstantExtensionBaseChange.AffineGenericHypotheses.nn,theorem,AnabelianGeometry/Foundations/AutomorphicForms/CuspidalTypes/Eigenspaces.lean,: 0 ≤ D.N
+PadicSections.G.FunctionFieldLanglands.ConstantExtensionBaseChange.howe_intertwining_of_premises,theorem,AnabelianGeometry/Foundations/AutomorphicForms/CuspidalTypes/HoweIntertwining.lean,: B2.G1 → B2.ScL → B2.HoweMeanOnPartOfBadSet → ConstantExtensionBaseChange.HoweIwahoriTypeLine
+PadicSections.G.FunctionFieldLanglands.Cv.finiteSpacesSmallRoots_of,theorem,AnabelianGeometry/Foundations/AutomorphicForms/HeckeRootBound/Main.lean,: CuspFormHypothesesConjunction → LocalAlgebraFacts → Cv.FiniteSpacesSmallRoots
+PadicSections.G.FunctionFieldLanglands.Cv.WhittakerUnfolding.kG1,theorem,AnabelianGeometry/Foundations/AutomorphicForms/WhittakerUnfolding/TwoSides.lean,: B2.G1
+PadicSections.G.FunctionFieldLanglands.Cv.WhittakerUnfolding.kZT,theorem,AnabelianGeometry/Foundations/AutomorphicForms/WhittakerUnfolding/TwoSides.lean,: LocalZetaHeckeIdentity
+PadicSections.G.FunctionFieldLanglands.Cv.WhittakerUnfolding.kEu,theorem,AnabelianGeometry/Foundations/AutomorphicForms/WhittakerUnfolding/TwoSides.lean,: EulerProductLogDerivative₂ ∧ EulerProductRankinSelbergExpansion
+PadicSections.G.necklaceCongruence_holds,theorem,AnabelianGeometry/Foundations/Combinatorics/Necklaces/Main.lean,: PadicSections.G.FunctionFieldLanglands.GroupRingUnramifiedFrobenius.UnramifiedGroupAlgebraFact
+PadicSections.G.ArtinSchreierPicard.ArtinSchreierExistence.artinSchreier_model_ff_holds,theorem,AnabelianGeometry/Foundations/Curves/ArtinSchreier/Existence.lean,: ModelStatement.ArtinSchreierIsFunctionField₂
+PadicSections.G.FunctionFieldLFunctionRoots.Compositum.RatFuncAlgClosure,abbrev,AnabelianGeometry/Foundations/Curves/BaseChange/Compositum.lean,₂ := AlgebraicClosure (RatFunc κ)
+PadicSections.functionFieldConstantsChange_holds,theorem,AnabelianGeometry/Foundations/Curves/ChangeOfConstants/Characteristic.lean,: FunctionFieldConstantsChange
+PadicSections.G.FunctionFieldLanglands.ConstantExtensionBaseChange.one_le_extensionDegree,theorem,AnabelianGeometry/Foundations/Curves/ConstantExtension/Trace.lean,(hX : X.IsValidConstantExtension) : 1 ≤ X.n
+PadicSections.G.AlgebraicDescentFunctionField.ffP,theorem,AnabelianGeometry/Foundations/Curves/ConstantModel/SubfieldFunctionField.lean,: SubfieldModelExistence
+PadicSections.isFunField_of_finite_ratFunc,theorem,AnabelianGeometry/Foundations/Curves/Curves/PicardTorsionCharZero/FunctionField.lean,: IsFunFieldOfFiniteOverRatFunc
+PadicSections.G.FrobeniusPowerEquiv.frobeniusPowersSepClosed_holds,theorem,AnabelianGeometry/Foundations/Curves/FrobeniusTwist/SubfieldImage.lean,: FrobeniusPowersSepClosed
+PadicSections.G.exists_galois_closure_frobenius,theorem,AnabelianGeometry/Foundations/Curves/FrobeniusTwists/GaloisClosure.lean,: FixedPlaceAsymptotics.ExistsGaloisClosureFrobenius
+PadicSections.G.ratFunc_fixed_place_count,theorem,AnabelianGeometry/Foundations/Curves/FrobeniusTwists/RationalFunctionField.lean,: FixedPlaceAsymptotics.RatFuncFixedPlaceCount
+PadicSections.G.CurveMapFinite.fin_holds,theorem,AnabelianGeometry/Foundations/Curves/FunctionFieldMaps/Finiteness.lean,: CurveMapOnPlacesParts.FunctionFieldMapsFinite
+PadicSections.G.Hzk.ChoiceFromFunctionField.isUnit_coordinate_mul_cuspPolynomial,theorem,AnabelianGeometry/Foundations/Curves/IntegralClosureLift/ChoiceFromField.lean,(hX : X.IsFrobeniusLevelData) (hyD : X.yD ≠ 0) : IsUnit (X.Dt.y * X.EvalAtCoordinate X.D0)
+PadicSections.G.Hzk.PowerCongruenceModPrime.pIdeal_pow_eq_bot,theorem,AnabelianGeometry/Foundations/Curves/IntegralClosureLift/PowerCongruence.lean,(hX : X.IsFrobeniusLevelData) : X.pA ^ X.κ = ⊥
+PadicSections.G.Hzk.PowerCongruenceModPrime.natCast_p_mem_pIdeal,theorem,AnabelianGeometry/Foundations/Curves/IntegralClosureLift/PowerCongruence.lean,(hX : X.IsFrobeniusLevelData) : (X.p : X.A) ∈ X.pA
+PadicSections.G.Hzk.PowerCongruenceModPrime.one_le_q_pow_kappa_sub_one,theorem,AnabelianGeometry/Foundations/Curves/IntegralClosureLift/PowerCongruence.lean,(hX : X.IsFrobeniusLevelData) : 1 ≤ X.q ^ (X.κ - 1)
+PadicSections.G.FunctionFieldBaseFacts,def,AnabelianGeometry/Foundations/Curves/MovingDivisors/LargeReducedDivisor.lean,: Prop := CurveBasicProperties.{0}
+PadicSections.G.artinSchreier_local_form,theorem,AnabelianGeometry/Foundations/Curves/Residues/ArtinSchreierCharacter.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.A0
+PadicSections.G.maximalIdealHeightOne,def,AnabelianGeometry/Foundations/Curves/UnramifiedExtensions/RamificationIndexOne.lean,": HeightOneSpectrum V.1 := ⟨IsLocalRing.maximalIdeal V.1, inferInstance, IsDiscreteValuationRing.not_a_field _⟩"
+PadicSections.TowResCon_con,theorem,AnabelianGeometry/Foundations/CurvesGoodReduction/ResidueAction/Contact.lean,(hRP : Api_RedPlace2.{0}) (hRF : EmbeddingResidueFieldFinite) (hPF : DegreeOnePlacesFiniteOverFiniteField) (hC : TowerSectionContactAtGoodPlace) : TowerResidueContact
+PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.TM_of_TM_of_T2,theorem,AnabelianGeometry/Foundations/EtaleCohomology/FibreTraces/Main.lean,(h5 : ProductFormulaTraceTheory.TM) (h2 : ProductFormulaTraceTheory.T2) : PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.TM
+PadicSections.G.FunctionFieldLanglands.TestFunctionFixedPoints.f_pos,theorem,AnabelianGeometry/Foundations/EtaleCohomology/TestFunctions/InertiaClusterPoint.lean,: 1 ≤ C.f
+PadicSections.G.fieldOfCoverExists_holds,theorem,AnabelianGeometry/Foundations/FieldTheory/Derivations/Integrality.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.FieldOfCoverExists
+PadicSections.ksGalois,theorem,AnabelianGeometry/Foundations/FieldTheory/KummerRelation/Galois.lean,: MaxProLIsGalois
+inertiaSylowGeneratorTransfer_holds,theorem,AnabelianGeometry/Foundations/FieldTheory/RationalFunctionField/SylowRestrictScalars.lean,: InertiaSylowGeneratorTransfer
+PadicSections.G.ModelInclusionProof.functionFieldModelInclusion_holds,theorem,AnabelianGeometry/Foundations/FormalGeometry/WittLiftFunctoriality/Inclusion.lean,: FunctionFieldModelInclusion
+PadicSections.G.PuncturedLineFrobeniusOrbits.fieldIso_hk,theorem,AnabelianGeometry/Foundations/FundamentalGroups/CoverOfLine/AlgebraicClosures.lean,: letI
+PadicSections.G.PuncturedLineFrobeniusOrbits.coverOfLine_isScalarTower,theorem,AnabelianGeometry/Foundations/FundamentalGroups/CoverOfLine/AlgebraicClosures.lean,: letI
+PadicSections.G.PuncturedLineFrobeniusOrbits.coverOfLine_isAlgClosure,theorem,AnabelianGeometry/Foundations/FundamentalGroups/CoverOfLine/AlgebraicClosures.lean,: letI
+PadicSections.G.PuncturedLineFrobeniusOrbits.closureIso_hA,theorem,AnabelianGeometry/Foundations/FundamentalGroups/CoverOfLine/AlgebraicClosures.lean,: letI
+PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.zFg_holds,theorem,AnabelianGeometry/Foundations/FundamentalGroups/FiniteGeneration/Main.lean,: PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.ZFg
+PadicSections.G.FrobeniusOnConstants.frConst,theorem,AnabelianGeometry/Foundations/FundamentalGroups/FrobeniusCorrespondenceLevels/FrobeniusConjugation.lean,: FrobeniusActsOnConstantsByPower
+PadicSections.G.KummerCharacterModPrime.down,def,AnabelianGeometry/Foundations/FundamentalGroups/KummerTransfer/KummerPrimeLevelKey.lean,(l : ℕ) : Multiplicative (ZMod (l ^ 1)) →* Multiplicative (ZMod l) := AddMonoidHom.toMultiplicative (ZMod.ringEquivCongr (pow_one l)).toAddMonoidHom
+PadicSections.inertialPairsOverBase_holds,theorem,AnabelianGeometry/Foundations/FundamentalGroups/LevelTransport/InertiaOverBase.lean,: InertialPairsOverBase
+PadicSections.G.TowerFrobenius.pFrob,theorem,AnabelianGeometry/Foundations/FundamentalGroups/ProLTower/Frobenius.lean,: TowerFrobeniusElements
+PadicSections.G.CompositumFunctionField.pFun,theorem,AnabelianGeometry/Foundations/FundamentalGroups/ProLTower/FunctionField.lean,: PFun
+PadicSections.of_cutB,theorem,AnabelianGeometry/Foundations/FundamentalGroups/RepresentationPullback/FixedFieldReduction.lean,(hFF : FiniteExtensionIsFunctionField₂) (hKill : PullbackKillsNontrivialInertia) (hFib : FinitePointsOverPlace) (hFr : ExistsFrobeniusAtHit) (hPow : FrobeniusPowerAtHit) : RepresentationPullback
+PadicSections.frobeniusLimitAutomorphism_holds,theorem,AnabelianGeometry/Foundations/FundamentalGroups/Specialization/Part02.lean,: FrobeniusLimitAutomorphism
+PadicSections.G.FunctionFieldTransportProof.transportAlongIsomorphisms_holds,theorem,AnabelianGeometry/Foundations/FundamentalGroups/Transport/Main.lean,: PadicSections.G.FunctionFieldTransport₂.TransportAlongIsomorphisms
+PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.FrobeniusOnCocyclesPart03._root_.PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.f3Of_holds,theorem,AnabelianGeometry/Foundations/GaloisCohomology/FrobeniusOnCocycles/Part03.lean,: CocycleRootsImplication
+PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.FrobeniusOnCocyclesPart04._root_.PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.f4Of_holds,theorem,AnabelianGeometry/Foundations/GaloisCohomology/FrobeniusOnCocycles/Part04.lean,: CocycleTraceImplication
+PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.SubspaceTraces.cd,theorem,AnabelianGeometry/Foundations/GaloisCohomology/FrobeniusOnCocycles/SubspaceTraces.lean,: S.charpoly * U.charpoly ∣ T.charpoly
+PadicSections.G.FunctionFieldLanglands.TraceMoments.tateSystem_simple_and_pure,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/BigMonodromy/Moments.lean,: ta.Simple ∧ ta.Pure
+PadicSections.G.FunctionFieldLanglands.hAv_holds,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Chebotarev/Average.lean,: PadicSections.G.FunctionFieldLanglands.HAv
+PadicSections.G.FunctionFieldLanglands.GenericPurity.ChebotarevDensity._root_.PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.chebotarev_equidistribution,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Chebotarev/Equidistribution.lean,: ChebotarevPositiveProportion
+PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.compactMatrixGroup_lemma_holds,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/CompactMatrixGroups/Main.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.RepresentationOffPlacesProperty
+PadicSections.adjoinIsFunctionField_holds,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/GeometricTower/FunctionField.lean,: AdjoinIsFunctionField
+PadicSections.G.FunctionFieldLanglands.InjectiveTupleMomentEstimates._root_.PadicSections.G.FunctionFieldLanglands.CompactMatrixGroups.monodromyMoments_holds,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Monodromy/Moments.lean,: CompactMatrixGroups.TestFunctionMomentBound
+PadicSections.G.FunctionFieldLFunctionRoots.EllAdicAlgClosure,abbrev,AnabelianGeometry/Foundations/GaloisRepresentations/OrdinaryPlaces/Statements.lean,(l : ℕ) [Fact l.Prime] : Type := PadicAlgCl l
+PadicSections.G.PurityGeneralLinear.purity_auxiliary_third,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.HAv
+PadicSections.G.PurityGeneralLinear.hLang_holds,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,₂ : PadicSections.G.FunctionFieldLanglands.LanglandsCorrespondenceForAll
+PadicSections.G.PurityGeneralLinear.purity_fundamentalIdentity,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.E1
+PadicSections.G.PurityGeneralLinear.purity_inducedEulerProduct,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.E2
+PadicSections.G.PurityGeneralLinear.di_holds,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,₃ : PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.FieldOfCoverExists
+PadicSections.G.PurityGeneralLinear.purityMain_df,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.DifferentInCovers
+PadicSections.G.PurityGeneralLinear.purity_frobeniusOnTower,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.T0
+PadicSections.G.PurityGeneralLinear.purityMain_cg,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.CuspInertiaGeneratorsBasis
+PadicSections.G.PurityGeneralLinear.tf_holds,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,₃ : PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.LFunctionRationality
+PadicSections.G.PurityGeneralLinear.tm_holds,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,₄ : PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.TM
+PadicSections.G.PurityGeneralLinear.purity_frobeniusTrace_two,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.T2
+PadicSections.G.PurityGeneralLinear.purity_frobeniusCount_two,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.C2
+PadicSections.G.PurityGeneralLinear.purityMain_rc,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.Rec
+PadicSections.G.PurityGeneralLinear.purity_frobeniusCount_three,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.C3
+PadicSections.G.PurityGeneralLinear.purity_characterInduction,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.B1
+PadicSections.G.PurityGeneralLinear.mo_holds,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,₃ : PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.Monomiality
+PadicSections.G.PurityGeneralLinear.purity_frobeniusCount_four,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.C4
+PadicSections.G.PurityGeneralLinear.purity_frobeniusCount_one,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.C1
+PadicSections.G.PurityGeneralLinear.purity_duality_one,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.D1
+PadicSections.G.PurityGeneralLinear.du_holds,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,₄ : PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.LFunctionDuality
+PadicSections.G.PurityGeneralLinear.purityMain_pts,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.Pts
+PadicSections.G.PurityGeneralLinear.purityMain_lin,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.Lin
+PadicSections.G.PurityGeneralLinear.purity_auxiliary_fifth,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.ZFg
+PadicSections.G.PurityGeneralLinear.purity_auxiliary_sixth,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.TM
+PadicSections.G.PurityGeneralLinear.purityMain_art,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.TeichmullerTraceCharacters
+PadicSections.G.PurityGeneralLinear.rankOne_statement_holds,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.WeightZeroRankOne
+PadicSections.G.PurityGeneralLinear.purityMain_mean,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.Mean
+PadicSections.G.PurityGeneralLinear.purityMain_nrm,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.Nrm
+PadicSections.G.PurityGeneralLinear.UlxHd_rpush,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.RPush
+PadicSections.G.PurityGeneralLinear.purityMain_det,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/Purity/MainTheorems.lean,: PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution.Det
+PadicSections.G.tameInertia_lemma_holds,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/TameInertia/Main.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.D2
+galoisMulMemWeilNeg_isAwayFromConstantTerms,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/WeilGroupCommutator/EqualizerField.lean,(hG0 : PadicSections.G.SectionDatumSenTheory.G0) (hC : IsometryFrobeniusPowerOnRootsOfUnity) : GaloisMulMemWeilNeg
+isometryFrobeniusPowerOnRootsOfUnity_holds,theorem,AnabelianGeometry/Foundations/GaloisRepresentations/WeilGroupCommutator/FrobeniusOnRootsOfUnity.lean,: IsometryFrobeniusPowerOnRootsOfUnity
+PadicSections.G.FunctionFieldLanglands.B2.character_mass_holds,theorem,AnabelianGeometry/Foundations/GroupTheory/DoubleCosetMass/Part01.lean,: DoubleCosetMass.NontrivialCharacterMassVanishes
+PadicSections.G.FunctionFieldLanglands.B2.orbit_decomposition_holds,theorem,AnabelianGeometry/Foundations/GroupTheory/DoubleCosetMass/Part04.lean,: DoubleCosetMass.MassOrbitDecomposition
+PadicSections.G.FunctionFieldLanglands.B2.doubleCosetMass_lemma_holds,theorem,AnabelianGeometry/Foundations/GroupTheory/DoubleCosetMass/Part05.lean,: DoubleCosetMass.RationalSolutionsSpan
+PadicSections.G.FiniteOrbitPeriodicity.FrobeniusTwistData.d,def,AnabelianGeometry/Foundations/LFunctions/CharacterSumVanishing/PeriodicPointValues.lean,: ℕ := minimalPeriod (HPlace.push X.s) X.W0
+PadicSections.G.FiniteOrbitPeriodicity.FrobeniusTwistData.d_pos,theorem,AnabelianGeometry/Foundations/LFunctions/CharacterSumVanishing/PeriodicPointValues.lean,: 0 < X.d
+PadicSections.G.FiniteOrbitPeriodicity.FrobeniusTwistData.PT_pos,theorem,AnabelianGeometry/Foundations/LFunctions/CharacterSumVanishing/PeriodicPointValues.lean,: 0 < X.CommonPeriod
+PadicSections.G.FiniteOrbitPeriodicity.FrobeniusTwistData.d_dvd_PT,theorem,AnabelianGeometry/Foundations/LFunctions/CharacterSumVanishing/PeriodicPointValues.lean,: X.d ∣ X.CommonPeriod
+PadicSections.G.characterSum_lemma_holds,theorem,AnabelianGeometry/Foundations/LFunctions/CharacterSums/Main.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.G5
+PadicSections.G.dualClassImplication_holds,theorem,AnabelianGeometry/Foundations/LFunctions/Duality/Main.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.DualClassImplication
+PadicSections.G.frobenius_element_exists,theorem,AnabelianGeometry/Foundations/LFunctions/GeometricTower/FrobeniusElement.lean,: PadicSections.G.FrobeniusElementExistence₂.Stmt
+PadicSections.G.FrobeniusPlaceStabilizer.powFixesPlaceIffDegreeDvd_of_fibre,theorem,AnabelianGeometry/Foundations/LFunctions/GeometricTower/PlaceStabilisers.lean,(hF1 : PlaceFibreCardEqDegree) : PowFixesPlaceIffDegreeDvd
+PadicSections.G.FunctionFieldLanglands.Cv.GodementJacquetCoefficient.HeckeEigenvalueFrame.eu1,theorem,AnabelianGeometry/Foundations/LFunctions/GodementJacquet/Nonvanishing.lean,: EulerProductLogDerivative₂
+PadicSections.G.inducedEulerProduct_holds,theorem,AnabelianGeometry/Foundations/LFunctions/InducedEulerProduct/Main.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.E2
+PadicSections.G.FunctionFieldLanglands.B2.normal_diagonalizable_holds,theorem,AnabelianGeometry/Foundations/LinearAlgebra/SimultaneousDiagonalization/Main.lean,: DoubleCosetMass.CommutingNormalRationalMatrices
+PadicSections.good_of_degree_one_frobenius,theorem,AnabelianGeometry/Foundations/NumberFields/FrobeniusPlaces/GoodPlace.lean,: GoodOfDegreeOneFrobenius
+PadicSections.G.RealQuadraticModularity.WittVectorsCharTwo,abbrev,AnabelianGeometry/Foundations/NumberFields/OpenSubgroups/PointConditions.lean,: Type := WittVector 2 (AlgebraicClosure (ZMod 2))
+PadicSections.G.RationalIntegers.gal,theorem,AnabelianGeometry/Foundations/NumberFields/PadicEmbeddings/RationalIntegers.lean,: IsGalois ℚ (HE.Cl ℚ)
+PadicSections.O.FrobeniusModel.N0,def,AnabelianGeometry/Foundations/Ordinarity/Characters/WeilPairingCharacters.lean,: ℕ := Nat.card m.G / Nat.card m.T0
+PadicSections.G.FunctionFieldLanglands.Lo.valuation_uniformizer_ne_zero,theorem,AnabelianGeometry/Foundations/PadicGroups/GeneralLinear/ElementaryMatrices.lean,₃ : O.valuation π ≠ 0
+PadicSections.G.determinantCongruence_implication_holds,theorem,AnabelianGeometry/Foundations/RepresentationTheory/DeterminantCongruence/Main.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.DeterminantCongruenceImplication
+PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.nilpotentMonomial_holds,theorem,AnabelianGeometry/Foundations/RepresentationTheory/NilpotentMonomial/Main.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.Monomiality
+PadicSections.G.ModTwoSections.Z2,abbrev,AnabelianGeometry/Foundations/Statements/ModTwoSections/Part01.lean,: Type := ZMod 2
+PadicSections.G.uo_holds,theorem,AnabelianGeometry/Foundations/TraceFormula/CocycleTrace/Part02.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.UnramifiedRingWithRootsOfUnity
+PadicSections.G.FunctionFieldLanglands.ConstantExtensionBaseChange.riemannRochDualLattice_of_riemannRoch,theorem,AnabelianGeometry/Foundations/TraceFormula/ConstantFieldExtension/RiemannRoch.lean,: B2.G0 → B2.RiemannRochForAdelicFamily → ConstantExtensionBaseChange.RiemannRochDualLattice
+PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.FrobeniusTraceSecondReduction._root_.PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.traceFormulaOfCocycleTrace_holds,theorem,AnabelianGeometry/Foundations/TraceFormula/FrobeniusTrace/SecondReduction.lean,: TraceFormulaOfCocycleTrace
+PadicSections.G.FunctionFieldLanglands.ConstantExtensionBaseChange.heckeConstantTermRelation_of_premises,theorem,AnabelianGeometry/Foundations/TraceFormula/HeckeRelations/ConstantTermRelation.lean,: Lo.ZMu → OrbitSumCombinatorics.SubspaceSumOverFiniteField → B2.G1 → B2.B0 → B2.C0 → B2.F1 → B2.ConstantTermHeckeFormula → ConstantExtensionBaseChange.TwoPlaceOperatorRelation → ConstantExtensionBaseChange.LegRelationFirstReduction
+PadicSections.G.FunctionFieldLanglands.ConstantExtensionBaseChange.heckeWeightedSumRelation_of_premises,theorem,AnabelianGeometry/Foundations/TraceFormula/HeckeRelations/WeightedSumRelation.lean,: DoubleCosetMass.MassHeckeAdjoint → B2.G0 → B2.FiniteCuspDataOfLevel → B2.CuspFormDualInvolution → B2.CuspFormTwistsAndAdjoints → ConstantExtensionBaseChange.TwoPlaceOperatorRelation → ConstantExtensionBaseChange.LegRelationSecondReduction
+PadicSections.G.FunctionFieldLanglands.ConstantExtensionBaseChange.gcd_degree_pos,theorem,AnabelianGeometry/Foundations/TraceFormula/LatticeCounting/PlaceCycle.lean,: 0 < Nat.gcd X.n x.deg
+PadicSections.G.FunctionFieldLanglands.isAlgebraic_rat_Qb,theorem,AnabelianGeometry/Foundations/TraceFormula/MomentMethod/ConjugateBounds.lean,: Algebra.IsAlgebraic ℚ HR.Qb
+PadicSections.G.FunctionFieldLanglands.OrbitSumCombinatorics.restrictedProductOrbitSum_holds,theorem,AnabelianGeometry/Foundations/TraceFormula/OrbitCounting/ProductCardinality.lean,: OrbitSumCombinatorics.RestrictedProductOrbitSum
+PadicSections.G.FiniteOverRationalField.finiteOverRationalFunctionField_holds,theorem,AnabelianGeometry/Foundations/Valuations/BoundedElements/FiniteExtensionCase.lean,: FiniteOverRationalFunctionField
+PadicSections.G.NorthcottFunctionField.compatibleSystemConstruction_holds,theorem,AnabelianGeometry/Foundations/Valuations/BoundedElements/Main.lean,₂ : BoundedElementsStatement₂
+PadicSections.G.NorthcottRational.northcottRationalFunctionField_holds,theorem,AnabelianGeometry/Foundations/Valuations/BoundedElements/RationalFunctionFieldCase.lean,: NorthcottRationalFunctionField
+PadicSections.G.fundamentalIdentity_holds,theorem,AnabelianGeometry/Foundations/Valuations/FundamentalIdentity/Main02.lean,: PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.E1
+PadicSections.inertialPairEquivariant_holds,theorem,AnabelianGeometry/Foundations/Valuations/InertiaElements/InertiaClosure.lean,: InertialPairEquivariant
+PadicSections.G.Hzk.charP_function_field,theorem,AnabelianGeometry/Foundations/Valuations/PsiAtPlaces/IntegralClosure.lean,(hX : X.IsFrobeniusLevelData) : CharP X.K X.p
+PadicSections.G.Hzk.transcendental_reduction_coordinate,theorem,AnabelianGeometry/Foundations/Valuations/PsiAtPlaces/IntegralClosure.lean,(hX : X.IsFrobeniusLevelData) : Transcendental X.k (X.red X.Dt.y)
+PadicSections.G.Hzk.red_p_eq_zero,theorem,AnabelianGeometry/Foundations/Valuations/PsiAtPlaces/IntegralClosure.lean,(hX : X.IsFrobeniusLevelData) : X.red (algebraMap X.Wk X.A X.pk) = 0
+PadicSections.G.CharactersAndValuations.Z2,abbrev,AnabelianGeometry/Foundations/Valuations/ReesIzumi/Statement.lean,: Type := ZMod 2
+PadicSections.G.inertiaPreservesReduction_holds,theorem,AnabelianGeometry/Foundations/Valuations/ResidueDiscs/InertiaKeepsGaussRing.lean,: InertiaPreservesReduction
+PadicSections.layer_decomposition_bound_of_residue_unramified,theorem,AnabelianGeometry/Foundations/Valuations/ResidueExtension/Main.lean,(hUnr : LayerResidueExtensionUnramified) : DecompositionImageBoundAbelianLayer
+PadicSections.G.Hzk.ReductionKernel.ker_red,theorem,AnabelianGeometry/Foundations/Valuations/UnipotenceAtPlaces/Transcendence.lean,(hX : X.IsFrobeniusLevelData) : RingHom.ker X.red = X.pA
+PadicSections.G.Hzk.ReductionKernel.findim,theorem,AnabelianGeometry/Foundations/Valuations/UnipotenceAtPlaces/Transcendence.lean,(hX : X.IsFrobeniusLevelData) : FiniteDimensional X.K0 X.K
+PadicSections.G.Hzk.ReductionKernel.y_transc,theorem,AnabelianGeometry/Foundations/Valuations/UnipotenceAtPlaces/Transcendence.lean,(hX : X.IsFrobeniusLevelData) : Transcendental X.k (X.red X.Dt.y)
+PadicSections.G.Hzk.ReductionKernel.d_ne,theorem,AnabelianGeometry/Foundations/Valuations/UnipotenceAtPlaces/Transcendence.lean,(hX : X.IsFrobeniusLevelData) : X.red (X.EvalAtCoordinate X.D0) ≠ 0
+PadicSections.GrothendieckTeichmullerTheory.R.HalfPeriodResidue,def,AnabelianGeometry/GrothendieckTeichmuller/EllipticCurves/Uniformization/Permutation.lean,": Fin 3 → Fin 2 → ZMod 2 := ![![0, 1], ![1, 1], ![1, 0]]"
+PadicSections.GrothendieckTeichmullerTheory.GaloisActionOnCovers.cardinalMk_ratFunc_rat_le_aleph0,theorem,AnabelianGeometry/GrothendieckTeichmuller/Topology/GaloisAction/Part09.lean,: #(RatFunc ℚ) ≤ ℵ₀
+HilbertianFields.HilbertianProofs.GaloisAndHenselianExamples.isGalois_rat_algebraicClosure,theorem,AnabelianGeometry/HilbertianFields/Proofs/GaloisAndHenselianExamples.lean,₃ : IsGalois ℚ (AlgebraicClosure ℚ)
+MainClauses.AnabelianReciprocity.PadicSection.Index.GaloisModel.instCompactSpaceSubtypeAbsGaloisMemSubgroup,instance,AnabelianGeometry/PadicSection/Index/Action.lean,Γ : CompactSpace M.Γ := isCompact_iff_compactSpace.1 (M.Γ.isClosed_of_isOpen M.isOpen).isCompact
+MainClauses.AnabelianReciprocity.PadicSection.Convolution.Embeddings.trdeg_constants,theorem,AnabelianGeometry/PadicSection/MiddleConvolution/Embeddings.lean,: Algebra.trdeg X.constants X.Ω = 1
+MainClauses.AnabelianReciprocity.PadicSection.Convolution.card_constants_le,theorem,AnabelianGeometry/PadicSection/MiddleConvolution/Geometric.lean,: #X.constants ≤ 𝔠
+card_le_continuum,theorem,AnabelianGeometry/PadicSection/MiddleConvolution/Unramified.lean,: #X.Ω ≤ 𝔠
+ProPGrothendieck.AbsoluteGenusZero.N.Pf.fb_holds,theorem,AnabelianGeometry/ProPGrothendieckConjecture/AbsoluteGenusZero/CyclotomicCharacter/Lemmas.lean,₂ : ArtinSchreierPicard.FrobeniusLiftExists₂
+ProPGrothendieck.AbsoluteGenusZero.N.Pf.hHR_weilSchmidtFrobenius,theorem,AnabelianGeometry/ProPGrothendieckConjecture/AbsoluteGenusZero/CyclotomicCharacter/Lemmas.lean,: HR.WeilSchmidtFrobenius
+ProPGrothendieck.AbsoluteGenusZero.transcendental_X_and_adjoin_X_eq_adjoin_inv,theorem,AnabelianGeometry/ProPGrothendieckConjecture/AbsoluteGenusZero/RationalFunctionGenerator/Main.lean,: Transcendental ℂ (RatFunc.X : RatFunc ℂ) ∧ ℂ⟮(RatFunc.X : RatFunc ℂ)⟯ = ℂ⟮(RatFunc.X : RatFunc ℂ)⁻¹⟯
+ProPGrothendieck.CurveTowers.U.metabelianQuotients_of,theorem,AnabelianGeometry/ProPGrothendieckConjecture/Curves/LemmasTwentyOne/Section13/Part27.lean,: W.W1 → M.LimitCurveAuxiliaryStatement → M.LeadInFunctionFields → M.EllipticLayerLemma → M.EllipticCircleLemma → M.EllipticDiscLemma → M.EllipticLeadLemma → T.B.LeadingTermExists
+ProPGrothendieck.CurveTowers.U.l1_of,theorem,AnabelianGeometry/ProPGrothendieckConjecture/Curves/LemmasTwentyOne/Section23/Part03.lean,: W.W2 → W.SizesBecomeSmall → W.OneStepIsFrobenius → W.L1
+ProPGrothendieck.HyperbolicCurves.inertia_on_roots_holds,theorem,AnabelianGeometry/ProPGrothendieckConjecture/HyperbolicCurves/AffineCurves/Kummer/InertiaOnRoots.lean,: ProPGrothendieck.HyperbolicCurves.MC'
+ProPGrothendieck.SO.A.B.mdB.cM,theorem,AnabelianGeometry/ProPGrothendieckConjecture/InfiniteGeometricImage/AffineAction/Towers/TowerModule/Pairing.lean,: CompactSpace B.M
+ProPGrothendieck.MotivicMarkedExtensions.T1.isPGroup_multiplicative_zmod,theorem,AnabelianGeometry/ProPGrothendieckConjecture/LemmasTwo/Part26/Lemmas/Part04.lean,₆ : IsPGroup l (Multiplicative (ZMod l))
+ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.inertiaProPTameLayersGood_holds,theorem,AnabelianGeometry/ProPGrothendieckConjecture/LemmasTwo/Part26/Part24/FirstLemmas/StatementsPart02.lean,₂ : InertiaProPTameLayersGood
+ProPGrothendieck.MotivicMarkedExtensions.T1.Z.inertiaProPTameLayersGood_holds,theorem,AnabelianGeometry/ProPGrothendieckConjecture/LemmasTwo/Part26/Part26/PreliminariesPart02.lean,: InertiaProPTameLayersGood
+ProPGrothendieck.NodalCurveReduction.infinite_places,theorem,AnabelianGeometry/ProPGrothendieckConjecture/SurfaceGroupActions/NodalCurves/FunctionFields/LogarithmicResidue.lean,₂ : Infinite M.FunctionFieldPlace
+ProPGrothendieck.NodalCurveReduction.CoordinatisedFunctionField.poleDegree_zero,theorem,AnabelianGeometry/ProPGrothendieckConjecture/SurfaceGroupActions/NodalCurves/FunctionFields/PoleDivisor.lean,: M.pd 0 = 0
+ProPGrothendieck.NodalCurveReduction.CoordinatisedFunctionField.poleDegree_one,theorem,AnabelianGeometry/ProPGrothendieckConjecture/SurfaceGroupActions/NodalCurves/FunctionFields/PoleDivisor.lean,: M.pd 1 = 0
+inertiaAtGoodPlace_of_CP_QX_QE_QC_QO_QG,theorem,AnabelianGeometry/ProPGrothendieckConjecture/SurfaceGroupActions/OnePuncture/GoodReduction/InertiaAtGoodPlace.lean,: SurfaceGroupOuterActions.K.LoopAndCapProperties → OncePuncturedCurveTower → GroupOfModelExists → CappedTower → HyperellipticOpenImage → GoodReductionInertiaInner → OncePuncturedFamilyOpenImage
+MainClauses.AnabelianReciprocity.ProP.Motives.isFunctionField_complex,theorem,AnabelianGeometry/ProPReciprocityLaw/Motives/CurveMembersJacobian.lean,: IsFunctionField ℂ (C.level U.toSubgroup)
+MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.Extension.compactSpace_,instance,AnabelianGeometry/ReciprocityLaw/Layers/Defs.lean,Δ : CompactSpace X.Δ := isCompact_iff_compactSpace.1 X.isClosed_Δ.isCompact
+MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.Strong.WeightOne.compactSpace_ker,instance,AnabelianGeometry/ReciprocityLaw/UnrestrictedRamification/WeilPairingMultiplier.lean,: CompactSpace Y.proj.ker := Y.toExtension.compactSpace_Δ
+SectionsAndComplements.FunctionField.s_one,theorem,AnabelianGeometry/SectionConjecture/GenusInequality/Reductions.lean,: R.Sends 1 1
+SectionsAndComplements.FunctionField.s_zero,theorem,AnabelianGeometry/SectionConjecture/GenusInequality/Reductions.lean,: R.Sends 0 0
+SectionsAndComplements.FunctionField.one,theorem,AnabelianGeometry/SectionConjecture/MovingPointSpecialisation/Places.lean,: R.Sends 1 1
+SectionsAndComplements.FunctionField.instIsGaloisSubtype,instance,AnabelianGeometry/SectionConjecture/HypothesisComparison/FundamentalGroup.lean,"ΩMemIntermediateFieldF : IsGalois C.F C.Ω := have : IsAlgClosure C.F C.Ω := ⟨inferInstance, inferInstance⟩ {}"
+SectionsAndComplements.FunctionField.zero,theorem,AnabelianGeometry/SectionConjecture/MovingPointSpecialisation/Places.lean,: R.Sends 0 0
+MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.Functions,abbrev,Challenge.lean,:= AlgebraicClosure (RatFunc ℂ)
+MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.Stability.Parity,abbrev,AnabelianGeometry/TeichmullerForms/LGroup/Stability/Words.lean,:= Multiplicative (ZMod 2)
+MainClauses.AnabelianReciprocity.Forms.Moduli.ProCurve.isGalois,instance,AnabelianGeometry/TeichmullerForms/Moduli/MarkedCurves.lean,: IsGalois X.base X.E := ProfiniteGalois.isGalois _ X.isOpen
+ArtinAllFields.EF.MC.CohomologyPosition.CocycleGenerators.instCompactSpaceSubtypeAlgEquivPadicPadicAlgClMemSubgroupFixingSubgroup_artinConjecture_1,instance,ArtinConjecture/AllFields/EveryField/MainConjecture/Pole/GeneratorsLemmas.lean,: CompactSpace K.fixingSubgroup := isCompact_iff_compactSpace.1 K.fixingSubgroup_isClosed.isCompact
+ArtinAllFields.EF.MC.CharacterRelations.card_chars,theorem,ArtinConjecture/AllFields/EveryField/MainConjecture/Sign/Characters.lean,: Fintype.card (Δ →* ℂˣ) = Nat.card Δ
+ArtinAllFieldsProofs.BreakFrobeniusDegree.breakUnit,theorem,ArtinConjecture/AllFieldsProofs/AdelicLevels/BreakUnit/Frobenius.lean,: ArtinGalois.BMid.BreakUnit
+ArtinGaloisProofs.z6eta.card_Phi,theorem,ArtinConjecture/GaloisFields/AutomorphicForms/ClosedFormGrowth/EntryBounds.lean,: 1 ≤ Fintype.card X.Φ
+ArtinGaloisProofs.drd.conjTranspose_eq_inv_of_mem_unitaryGroup,theorem,ArtinConjecture/GaloisFields/AutomorphicForms/DeRhamDifferential/ChevalleyEilenbergEquivariance.lean,{κ : GL (Fin D.N) ℂ} (hu : (κ : Matrix (Fin D.N) (Fin D.N) ℂ) ∈ Matrix.unitaryGroup (Fin D.N) ℂ) : (κ : Matrix (Fin D.N) (Fin D.N) ℂ)ᴴ = ((κ⁻¹ : GL (Fin D.N) ℂ) : Matrix (Fin D.N) (Fin D.N) ℂ)
+ArtinGaloisProofs.HeckeFrobeniusValues.a_one,lemma,ArtinConjecture/GaloisFields/Families/AxisFrobenius/ConjugateCharacter.lean,: A.a 1 = 0
+ArtinGaloisProofs.FrobeniusPowerAction.primesApart,theorem,ArtinConjecture/GaloisFields/Families/AxisFrobenius/DistinctPrimes.lean,: PrimesApart
+ArtinGaloisProofs.FrobeniusPowerAction.a_one,theorem,ArtinConjecture/GaloisFields/Families/AxisFrobenius/FrobeniusPowers.lean,: A.a 1 = 0
+ArtinGaloisProofs.FrobeniusPowerAction.two_ne,theorem,ArtinConjecture/GaloisFields/Families/AxisFrobenius/TwoCyclePrimes.lean,: (2 : ZMod B.p) ≠ 0
+ArtinGaloisProofs.CoefficientLatticeFiniteness.galQ,instance,ArtinConjecture/GaloisFields/Families/CoefficientLattice/GaloisClosure.lean,: IsGalois ℚ_[B.p] (Ql B.p) := IsAlgClosure.isGalois _ _
+ArtinGalois.Fam.double_coset_decomposition_holds,theorem,ArtinConjecture/GaloisFields/Families/CohomologyFiniteness/DoubleCosetDecomposition.lean,: ArtinGalois.Fam.DoubleCosetSpaceFinite
+ArtinGaloisProofs.InertHeckePolyShape.two_ne,theorem,ArtinConjecture/GaloisFields/Families/InertPlaces/BlockCoordinates.lean,: (2 : ZMod B.p) ≠ 0
+ArtinGaloisProofs.B3has2.A1,abbrev,ArtinConjecture/GaloisFields/GaloisCohomology/HassePrinciple/Cochains.lean,: Type := Fin 1 → ZMod 2
+ArtinGaloisProofs.AuxiliaryPrimesFrobenius.k_le_K,theorem,ArtinConjecture/GaloisFields/GaloisRepresentations/AuxiliaryPrimes/ConjugationSign.lean,: d2.k ≤ d9.K
+ArtinGaloisProofs.AuxiliaryPrimesFrobenius.F_le_K,theorem,ArtinConjecture/GaloisFields/GaloisRepresentations/AuxiliaryPrimes/ConjugationSign.lean,: d9.F ≤ d9.K
+ArtinGaloisProofs.AuxiliaryPrimesFrobenius.E_le_k,theorem,ArtinConjecture/GaloisFields/GaloisRepresentations/AuxiliaryPrimes/ConjugationSign.lean,: d2.E ≤ d2.k
+ArtinGaloisProofs.AuxiliaryPrimesFrobenius.frakK_le_K,theorem,ArtinConjecture/GaloisFields/GaloisRepresentations/AuxiliaryPrimes/FrobeniusCharpoly.lean,: d7.kk ≤ d9.K
+ArtinGaloisProofs.AugmentationLimit.two_ne,lemma,ArtinConjecture/GaloisFields/GaloisRepresentations/AxisChebotarev/Conjugates.lean,: (2 : ZMod B.p) ≠ 0
+ArtinGaloisProofs.WeilDeligneUnramifiedTwist.residue_card_cast_ne_zero,theorem,ArtinConjecture/GaloisFields/GaloisRepresentations/WeilDeligne/UnramifiedTwist.lean,₂ : (x.q : ℂ) ≠ 0
+ArtinGaloisProofs.WeilDeligneFrobeniusReciprocity.hP,theorem,ArtinConjecture/GaloisFields/GaloisRepresentations/WeilDeligne/WeilGroupInclusion.lean,: M'.pt.P = M.pt.P
+ArtinGaloisProofs.WeilDeligneFrobeniusReciprocity.deg_ne,theorem,ArtinConjecture/GaloisFields/GaloisRepresentations/WeilDeligne/WeilGroupInclusion.lean,: e.deg ≠ 0
+ArtinGaloisProofs.LocalKernelBound.haar,theorem,ArtinConjecture/GaloisFields/HarmonicAnalysis/LocalKernel/DiagonalValue.lean,: μ.IsHaarMeasure
+ArtinGalois.GaussianLocalMoments.hProb_holds,theorem,ArtinConjecture/GaloisFields/HarmonicAnalysis/LocalMoments/ProbabilityMeasure.lean,: ArtinGalois.GaussianLocalMoments.LocalHaarProbabilities
+compactSpace_glOne_maximalCompact,theorem,ArtinConjecture/GaloisFields/LFunctions/EpsilonFactors/GaussSumShell.lean,: CompactSpace (RamanujanSelberg.KO y.v 1)
+ArtinGaloisProofs.EpsilonFactorTransport.inv_map,theorem,ArtinConjecture/GaloisFields/LFunctions/LocalFactors/EpsilonConjugatePlace.lean,: U.inv = V.inv.map X.val.mulVecLin ∧ U.inertiaInvariantsKerMonodromy = V.inertiaInvariantsKerMonodromy.map X.val.mulVecLin
+ArtinGaloisProofs.EntryBoundsBallVolumes.q_haar,theorem,ArtinConjecture/GaloisFields/LFunctions/SplitZetaContinuation/CellBounds.lean,: Q.splitQuotientMeasure.IsAddHaarMeasure
+ArtinGaloisProofs.e_swap0.log_residue_card_ne_zero,theorem,ArtinConjecture/GaloisFields/LFunctions/TwistComparison/ArtinMapCharacters.lean,: Real.log (x.q : ℝ) ≠ 0
+ArtinGaloisProofs.z4trunc.card_pos,theorem,ArtinConjecture/GaloisFields/Lattices/MahlerCriterion/InfinitePlaceTuples.lean,: 0 < Fintype.card X.Φ
+ArtinGaloisProofs.SlabIntegralUnfolding.card_pos,theorem,ArtinConjecture/GaloisFields/MeasureTheory/FundamentalDomains/SlabUnfolding.lean,: 0 < Fintype.card X.ι
+ArtinGalois.AutomorphicHeckeAnalysis.RightEquivariantAveraging.intG_holds,theorem,ArtinConjecture/GaloisFields/PadicGroups/KirillovModel/Integrability.lean,: ArtinGalois.AutomorphicHeckeAnalysis.RightEquivariantAveraging.HaarMeasureUnipotentDisintegration
+ArtinGaloisProofs.InertUnfolding.haar',theorem,ArtinConjecture/GaloisFields/PadicGroups/OrbitalIntegralUnfolding/MeasureLemmas.lean,: D.dx.IsAddHaarMeasure
+ArtinGaloisProofs.ConjugateTorusFrobenius.not_real,theorem,ArtinConjecture/GaloisFields/RealGroups/CohomologicalWeights/ComplexTorus.lean,(ι : D.K →+* ℂ) : ¬ ComplexEmbedding.IsReal ι
+ArtinGalois.Fam.FirstHypotheses.C_fam,def,ArtinConjecture/GaloisFields/Statements/FamilyAssembly/FirstHypotheses.lean,: Prop := HeckePolysInterpolate.DihedralFamilyExistenceReduction₂ → HeckePolysInterpolate.DihedralSplittingFieldDatum → HeckePolysInterpolate.FiniteDomainMapAndCompositum → HeckePointsOverArithmetic.N_join → HeckePointsOverArithmetic.FrobeniusInQuadraticExtension → HeckePointsOverArithmetic.HeckeRootProductIsDeterminant → HeckePointsOverArithmetic.PSingle → HeckePolysInterpolate.CoefficientRingExi
+LatticeDatumChoices.haar,theorem,ArtinConjecture/GaloisFields/Statements/TotallyComplexFields/ArchimedeanDatum.lean,: d.μ.IsHaarMeasure
+ArtinGaloisProofs.CoordinateChangeLabels.card_,theorem,ArtinConjecture/GaloisFields/Topology/ChainPullback/CoordinateChange.lean,Φ : Fintype.card Y.Φ = Fintype.card X.Φ
+ArtinGaloisProofs.CupFundamentalIntegral.card_pos,theorem,ArtinConjecture/GaloisFields/Topology/CupProduct/FundamentalChainIntegral.lean,: 0 < Fintype.card X.ι
+ArtinGaloisProofs.RelativeBoundarySplit.card_pos,theorem,ArtinConjecture/GaloisFields/Topology/RelativeHomology/IntegralFunctional.lean,: 0 < Fintype.card X.ι
+ArtinGaloisProofs.a5_x2.hx,instance,ArtinConjecture/GaloisFields/TraceFormula/InertOrbitalIdentity/BlockShear.lean,: Q.Dx.dx.IsAddHaarMeasure := Q.Dx.haar
+ArtinGaloisProofs.StepLeftSideReduction.splitQuotientMeasure_haar',theorem,ArtinConjecture/GaloisFields/TraceFormula/LevelReduction/FirstPushforward.lean,: Q.splitQuotientMeasure.IsAddHaarMeasure
+ArtinGaloisProofs.QuadraticExtensionCoordinates.isAddHaarMeasure_base_dx,instance,ArtinConjecture/GaloisFields/TraceFormula/NonsplitSectionChange/SelfDualMeasure.lean,: Q.Dy.dx.IsAddHaarMeasure := Q.Dy.haar
+ArtinGaloisProofs.OrbitalDecomposition.unipotentHaarProduct_holds,theorem,ArtinConjecture/GaloisFields/TraceFormula/OrbitSum/ProductMeasure.lean,: UnipotentHaarProduct
+ArtinGaloisProofs.SplitOrbitStepPositive.splitQuotientMeasure_haar,theorem,ArtinConjecture/GaloisFields/TraceFormula/SplitInductiveStep/IndexMerge.lean,: Q.splitQuotientMeasure.IsAddHaarMeasure
+ArtinGaloisProofs.SplitOrbitalConvergence.q_haar',theorem,ArtinConjecture/GaloisFields/TraceFormula/SplitOrbitalConvergence/ConvergenceOfBounded.lean,: Q.splitQuotientMeasure.IsAddHaarMeasure
+ArtinGaloisProofs.a5x_xs2.isAddHaarMeasure_dy,instance,ArtinConjecture/GaloisFields/TraceFormula/SplitUnipotentFourier/TriangularChange.lean,: Q.Dy.dx.IsAddHaarMeasure := Q.Dy.haar
+ArtinGaloisProofs.a5x_xs2.isAddHaarMeasure_qmeas,theorem,ArtinConjecture/GaloisFields/TraceFormula/SplitUnipotentFourier/TriangularChange.lean,: Q.splitQuotientMeasure.IsAddHaarMeasure
+ArtinSoluble.X.Fr.Out.WhittakerMean.haar,theorem,ArtinConjecture/SolubleLayers/AutomorphicForms/AutomorphicFamilies/UnramifiedTestFunctions/WhittakerMean.lean,: Q.splitQuotientMeasure.IsAddHaarMeasure
+card_residue,theorem,Results/Clauses/EtaleCohomology/Automorphy/WeilConjectures.lean,: Nat.card (IsLocalRing.ResidueField (Localization.AtPrime v.asIdeal)) = Ideal.absNorm v.asIdeal
+ArtinSoluble.C.Zeta.TateFactors.IsNormTwistOfCharacter.invN,theorem,ArtinConjecture/SolubleLayers/CharacterMainConjecture/Zeta/TateFactors/Gamma.lean,: V.inertiaInvariantsKerMonodromy = V.inv
+ArtinSoluble.L.Blk.GalAux.instCompactSpaceSubtypeAlgEquivPadicPadicAlgClMemSubgroupFixingSubgroup_artinConjecture,instance,ArtinConjecture/SolubleLayers/LinearMethod/Blocks/Galois/FrobeniusSurjective.lean,: CompactSpace K.fixingSubgroup := isCompact_iff_compactSpace.1 K.fixingSubgroup_isClosed.isCompact
+ArtinSoluble.L.Blk.IwAux.instCompactSpaceSubtypeAlgEquivPadicPadicAlgClMemSubgroupFixingSubgroup_artinConjecture,instance,ArtinConjecture/SolubleLayers/LinearMethod/Blocks/VolumeForm/Iwasawa/NaturalComplex.lean,: CompactSpace K.fixingSubgroup := isCompact_iff_compactSpace.1 K.fixingSubgroup_isClosed.isCompact
+ArtinSoluble.L.FE.AltSd.card_pos,theorem,ArtinConjecture/SolubleLayers/LinearMethod/RelativeCycles/AlternatingCochains.lean,: 0 < Fintype.card X.ι
+GeneralLinearForms.Main.Top.local_cartan_decomposition,theorem,AutomorphicForms/GeneralLinear/EveryPlace/Assembly.lean,: GeneralLinearForms.ConverseTheoremPreliminaries.LocalCartanDecomposition
+GeneralLinearForms.Main.Top.adelic_iwasawa_decomposition_holds,theorem,AutomorphicForms/GeneralLinear/EveryPlace/Assembly.lean,: GeneralLinearForms.GodementJacquet.AdelicIwasawaDecomposition₃
+GeneralLinearForms.Main.Top.zeta_integral_finite_decomposition,theorem,AutomorphicForms/GeneralLinear/EveryPlace/Assembly.lean,: GeneralLinearForms.RecurrencesAndSeparation.ZetaIntegralFiniteDecomposition
+GeneralLinearForms.Main.Top.s_EisensteinSums_St_haarE,theorem,AutomorphicForms/GeneralLinear/EveryPlace/Assembly.lean,: GeneralLinearForms.EisensteinSums.ArchimedeanHaarUnimodular
+GeneralLinearForms.Main.Top.s_ArchimedeanWhittakerIntegrals_St_pfA,theorem,AutomorphicForms/GeneralLinear/EveryPlace/Assembly.lean,: GeneralLinearForms.ArchimedeanWhittakerIntegrals.UnipotentFoldingHaar
+GeneralLinearForms.Main.Top.archimedean_gl_haar_is_product,theorem,AutomorphicForms/GeneralLinear/EveryPlace/Assembly.lean,: GeneralLinearForms.ArchimedeanParameters.ArchimedeanGLHaarIsProduct
+GeneralLinearForms.OneLevel.Gamma.instCompactSpaceSubtypeElemQuaternionRealS3MemSubgroupPin,instance,AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/SolubleFields/RealShiftUniqueness.lean,: CompactSpace Spin.pin := isCompact_iff_compactSpace.1 Spin.isClosed_pin.isCompact
+GeneralLinearForms.OneLevel.Gamma.map_hp,theorem,AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/SolubleFields/RealShiftUniqueness.lean,: hp.map Subtype.val = haarOn Spin.pin
+GeneralLinearForms.KunzeStein.sl.haar,theorem,AutomorphicForms/GeneralLinear/NumberFields/HarmonicAnalysis/KunzeStein/SpecialLinearHaarMeasure.lean,: m.IsHaarMeasure
+GeneralLinearForms.TwistedTrace.invInv,theorem,AutomorphicForms/GeneralLinear/NumberFields/TraceFormula/TwistedTraceFormula/TraceIntegrals.lean,[m.IsHaarMeasure] [m.IsMulRightInvariant] : m.IsInvInvariant
+GeneralLinearForms.Proofs.whittakerMellinAbsoluteBound_of,theorem,AutomorphicForms/GeneralLinear/Proofs/ArchimedeanModels/RealGroups/MellinTransform/Convergence.lean,: ArchimedeanWhittakerIntegrals.ModulusCharacterKernelRules → ArchimedeanWhittakerIntegrals.UnitsIntegralIsHaar → FunctionalCoefficientsSmooth → WhittakerMellinAbsoluteBound
+GeneralLinearForms.Proofs.instMetrizableSpaceUnits,instance,AutomorphicForms/GeneralLinear/Proofs/ArchimedeanWhittakerIntegrals/Convolution/Integrability.lean,: TopologicalSpace.MetrizableSpace 𝕜ˣ := Units.isEmbedding_val₀.metrizableSpace example : LocallyCompactSpace 𝕜ˣ := inferInstance example : IsTopologicalGroup 𝕜ˣ := inferInstance example [MeasurableSpace 𝕜] [BorelSpace 𝕜ˣ] (ν : Measure 𝕜ˣ) [ν.IsHaarMeasure] : ν.IsInvInvariant := inferInstance example [MeasurableSpace 𝕜] [BorelSpace 𝕜ˣ] (ν : Measure 𝕜ˣ) [ν.IsHaarMeasure] : SFinite ν := inferInstanc
+GeneralLinearForms.GodementJacquet.CompactSubgroupHaarMeasure.main,theorem,AutomorphicForms/GeneralLinear/Proofs/GodementJacquet/MatrixMeasures/CompactSubgroupHaar.lean,: St_nu
+right_inv,theorem,Functoriality/SmallRank/TraceFormula/EulerPoincarePairs/EllipticOrbitalIntegrals.lean,(μ : Measure RealGL2) [μ.IsHaarMeasure] : μ.IsMulRightInvariant
+GaussianFoundations.Lie.SU2,abbrev,GaussianModel/Foundations/CompactLieGroups/Defs.lean,:= Matrix.specialUnitaryGroup (Fin 2) ℂ
+Modular._root_.riemannZeta_six,theorem,ForMathlib/Elliptic/Uniformisation.lean,: riemannZeta 6 = π ^ 6 / 945
+IsDedekindDomain.HeightOneSpectrum.realValuation_residueChar_lt_one,theorem,ForMathlib/NumberField/Place/ValuationRing.lean,: w.realValuation w.residueChar < 1
+PadicPlace.IsFrobenius,abbrev,ForMathlib/Padic/Place/Basic.lean,(σ : ℂ ≃+* ℂ) : Prop := v.IsFrobeniusPow 1 σ
+UnitaryShimuraModels.frobV_holds,theorem,Functoriality/SmallRank/AbelianVarieties/AbelianSchemes/FrobeniusSymmetricTensors.lean,: FrobeniusVerschiebungExists
+UnitaryShimuraModels.FrobeniusSymmetricTensors.frobeniusPullbackPower_holds,theorem,Functoriality/SmallRank/AbelianVarieties/AbelianSchemes/UnramifiedAlgebraPoints.lean,: FrobeniusPullbackPower
+AbelianSurfaceModularity.frb,theorem,Functoriality/SmallRank/AbelianVarieties/AbelianSurfaces/Frobenius.lean,: T.FrobeniusEndomorphismPullback
+AbelianSurfaceModularity.L.fin,theorem,Functoriality/SmallRank/Assembly/AbelianSurfaces/PotentiallyAbelian.lean,: T.AbelianFiniteFieldFacts
+diesOverFiniteFieldOfVanishing_holds,theorem,Functoriality/SmallRank/Assembly/VanishingBelowMiddleDegree/TrivialCharacter.lean,: DiesOverFiniteFieldOfVanishing
+LocallySymmetricDeRham.AdelicUnitaryGroupFour.card_IH,theorem,Functoriality/SmallRank/AutomorphicForms/CohomologyU22/AdelicUnitaryGroup.lean,: Fintype.card (EvenUnitaryIndex 2) = 4
+UnitaryTraceFormula.LatticeDatumChoices.haar,theorem,Functoriality/SmallRank/AutomorphicForms/LatticeDatum/Defs.lean,: d.μ.IsHaarMeasure
+ClassFieldsTheory.LocalFieldAnalysis.IsLubinTateFrobenius.cont,lemma,Functoriality/SmallRank/ClassFieldTheory/LubinTate/FundamentalLemma.lean,: Continuous σ
+TotallyRealModularity.HasseWeilCompletedLFunction.summable_five,lemma,Functoriality/SmallRank/EllipticCurves/HasseWeil/ReductionType.lean,: LSeriesSummable ((↑) ∘ W.LFunction) 5
+EtaleCohomologyTheory.trdeg_ratFunc_le_one,theorem,Functoriality/SmallRank/EtaleCohomology/ArtinVanishing/LocalStep.lean,(κ : Type) [Field κ] : Algebra.trdeg κ (RatFunc κ) ≤ 1
+EtaleDuality.AffineSpaceCharts.RatFuncAlgebraicClosure,abbrev,Functoriality/SmallRank/EtaleCohomology/Duality/AffineSpaceOverLine.lean,₂ (κ : Type) [Field κ] : Type := AlgebraicClosure (RatFunc κ)
+EtaleCohomologyTheory.h1_trdeg,theorem,Functoriality/SmallRank/EtaleCohomology/Kummer/AffineKummerCovers.lean,: Algebra.trdeg Ω (FractionRing (Polynomial Ω)) ≤ 1
+AutomorphicRepresentationsGL.GaloisRepresentationBasics.residue_card_eq,lemma,Functoriality/SmallRank/GaloisRepresentations/Basics/WeilDelignePurity.lean,: y.q = x.q
+DworkFamily.DworkMonodromyAllRanks.inertiaFixesBlocks_holds,theorem,Functoriality/SmallRank/GaloisRepresentations/DworkMonodromyAllRanks/Main.lean,: DworkFamily.DworkMonodromyAllRanks.InertiaFixesBlocks
+TotallyRealModularity.SLTwoPerfect.inertia_preserves_SL2,theorem,Functoriality/SmallRank/GaloisRepresentations/GlobalLifts/Adequacy.lean,: UnramifiedExtensionKeepsSLTwo
+LocalGlobalTorsion.T.GeometricFrobeniusDensity.trace_eq,theorem,Functoriality/SmallRank/GaloisRepresentations/LocalGlobalTorsion/Statements.lean,: M.trace = -M.charpoly.coeff 3
+inertiaCharacterValues_unramified,theorem,Functoriality/SmallRank/GaloisRepresentations/LocalGlobalUnramified/FrobeniusInertiaTraces.lean,(hC : ConjugationActionOnPlaces) : InertV
+TaylorWilesLevelData.psi_single_mem,lemma,Functoriality/SmallRank/HeckeAlgebras/TaylorWilesSystems/GroupRingCharacters.lean,(δ : Fin d.q → ZMod (c.l ^ d.N)) : ψ (AddMonoidAlgebra.single δ 1) ∈ Ol c.l
+TotallyRealModularity.ResiduallyIrreducible.IrreducibleAssembly.curveFrobeniusGenerating_holds,theorem,Functoriality/SmallRank/GaloisRepresentations/ResiduallyIrreducible/Adequacy.lean,: CurveFrobeniusGenerating
+AutomorphyLifting.AutomorphicTaylorWilesLevelData.psi_single_mem,lemma,Functoriality/SmallRank/GaloisRepresentations/TaylorWilesSystems/Lattices.lean,(δ : Fin d.q → ZMod (c.l ^ d.N)) : ψ (AddMonoidAlgebra.single δ 1) ∈ Ol c.l
+AutomorphyLifting.E.ResidualTaylorWilesLevelData.psi_single_mem,lemma,Functoriality/SmallRank/GaloisRepresentations/TaylorWilesSystems/ResidualAugmentation.lean,(δ : Fin d.q → ZMod (c.l ^ d.N)) : ψ (AddMonoidAlgebra.single δ 1) ∈ Ol c.l
+SchurFunctorLifts.LaurentSliceTopTerm.rho,abbrev,Functoriality/SmallRank/HarmonicAnalysis/TorusMeasures/MaximumPrinciple.lean,: Measure (UnitAddCircle × UnitAddCircle) := AddCircle.haarAddCircle.prod AddCircle.haarAddCircle
+SchurFunctorLifts.hc,abbrev,Functoriality/SmallRank/HarmonicAnalysis/TorusMeasures/SeparatingDirection.lean,: Measure UnitAddCircle := AddCircle.haarAddCircle
+SchurFunctorLifts.WeylDenominatorNorm.card_pos,theorem,Functoriality/SmallRank/HarmonicAnalysis/TorusMeasures/SeparatingDirection.lean,: 0 < Nat.card g.G
+TameTaylorWilesSystems.CgU.IC.SpecialisationSpace,abbrev,Functoriality/SmallRank/HeckeAlgebras/CongruenceInterpolation/GroupRingForms.lean,: Type := ZMod (c.l ^ c.K) → Fin c.dd → Ql c.l
+TameTaylorWilesSystems.CgU.IC.bM,def,Functoriality/SmallRank/HeckeAlgebras/CongruenceInterpolation/GroupRingForms.lean,": Module.Basis (Σ _ : Fin c.dd, Fin 1 → ZMod (c.l ^ c.K)) (OE c.E) c.MM := Pi.basis fun _ => AddMonoidAlgebra.basis (Fin 1 → ZMod (c.l ^ c.K)) (OE c.E)"
+UniformisedCompactification.GroupCohomologyBaseChange.card_ne,theorem,Functoriality/SmallRank/HeckeAlgebras/UnitaryU22/CoefficientBaseChange.lean,: Fintype.card (L.K ⧸ K'.subgroupOf L.K) ≠ 0
+haarDec,theorem,Functoriality/SmallRank/MeasureTheory/QuotientMeasures/MatrixLebesgueMeasure.lean,: E5.HaarDec
+MiddleDegreeVanishing.BaseChangeTwist.exists_baseChange_frobenius_twist,theorem,Functoriality/SmallRank/ModuliSpaces/PELLocalTheory/BaseChangeDivisibility.lean,: type_of% @MiddleDegreeVanishing.FrobeniusTwistComposition.exists_baseChange_twist
+MiddleDegreeVanishing.LocDone.frobenius_twist_calculus,theorem,Functoriality/SmallRank/ModuliSpaces/PELLocalTheory/SpecialisationMaps.lean,: FrobeniusAtPlaceCalculus
+MiddleDegreeVanishing.LocDone.frobenius_twist_over_field,theorem,Functoriality/SmallRank/ModuliSpaces/PELLocalTheory/SpecialisationMaps.lean,: FrobeniusAtPlaceRecognition
+DerivedPatching.SpecialFibreFrobenius.lz,theorem,Functoriality/SmallRank/ModuliSpaces/UnitaryCorrespondences/FrobeniusFinite.lean,: (c.L.l : c.κ) = 0
+DerivedPatching.FrobeniusClosedPointReduction.lz,theorem,Functoriality/SmallRank/ModuliSpaces/UnitaryCorrespondences/FrobeniusLattice.lean,: (c.L.l : c.κ) = 0
+DerivedPatching.SpecialFibreFrobenius.sT_self,theorem,Functoriality/SmallRank/ModuliSpaces/UnitaryCorrespondences/LatticesFrobeniusSection.lean,: c.sT c.κ = c.sκ
+UnitaryShimuraModels.ResidueFieldValuationLemmas._root_.UnitaryShimuraModels.fixedByFrobeniusPower_holds,theorem,Functoriality/SmallRank/ModuliSpaces/UnitaryShimuraModels/FiniteAlgebras.lean,: FixedByFrobeniusPower
+ModularityOverCMFields.FrobeniusCongruenceNorms.ra0,theorem,Functoriality/SmallRank/NumberFields/SupportProblem/FrobeniusCongruences.lean,: ReductionTorsionCase
+LocalCoefficients.PrincipalSeriesSegments.hecke_recUnramifiedFrobenius_holds,theorem,Functoriality/SmallRank/PadicGroups/LocalLanglandsRankOne/PrincipalSeriesHecke.lean,: HeckeRecUnramifiedFrobenius
+LocalCoefficients.SymplecticLocalCoefficient.explicit_unipotentHaarMeasure_holds,theorem,Functoriality/SmallRank/PadicGroups/SymplecticLocalCoefficients/WhittakerFunctional.lean,: LocalCoefficients.UnipotentHaarMeasure
+UnitaryBaseChange.UnitaryIwahoriSubgroup.intertwinerFunctionals_thirdCondition_holds,theorem,Functoriality/SmallRank/PadicGroups/UnitaryIwahori/CosetCount.lean,: SphericalIntertwinerFunctionals.FrobeniusEigenfunctional
+PolarisedDeformation.hg.o2,lemma,Functoriality/SmallRank/Parts/Part03.lean,: (Multiplicative.ofAdd (1 : ZMod 2)) * Multiplicative.ofAdd 1 = 1
+PolarisedDeformation.hg.o2',lemma,Functoriality/SmallRank/Parts/Part03.lean,: (Multiplicative.ofAdd (1 : ZMod 2)) ≠ 1
+LocalHarmonicAnalysis.RealWhittakerUniqueness.QuasiSplitMatrixData.N_right,theorem,Functoriality/SmallRank/RealGroups/WhittakerUniqueness/BigCell.lean,(ν : Measure M.N) [ν.IsHaarMeasure] : ν.IsMulRightInvariant
+SchurFunctorLifts.ChamberDistanceBound.card_pos,theorem,Functoriality/SmallRank/RepresentationTheory/BasedRings/MassDeterminantBounds.lean,: (0 : ℝ) < Nat.card g.G
+QuaternionJacquetLanglands.IwasawaHaarMeasure.haar_right,theorem,Functoriality/SmallRank/TraceFormula/EulerPoincarePairs/PolarCoordinates.lean,(μ : Measure RealGL2) [μ.IsHaarMeasure] : μ.IsMulRightInvariant
+QuaternionJacquetLanglands.IwasawaHaarMeasure.iwasawaIntegration_holds,theorem,Functoriality/SmallRank/TraceFormula/EulerPoincarePairs/PolarCoordinates.lean,: IwasawaIntegration
+UnitaryBaseChange.MatrixLatticeDatum.LatticeDatumChoices.haar,theorem,Functoriality/SmallRank/TraceFormula/MatrixLatticeDatum/TwistingAutomorphism.lean,: d.μ.IsHaarMeasure
+TwistedTraceFormula.fdx,theorem,Functoriality/SmallRank/TraceFormula/TwistedUnfolding/IwasawaIntegration.lean,: LeviHaarAndWeightsExist
+frobeniusOperationsReduction_holds,theorem,Functoriality/Statements/AutomorphicForms/AdjointLift/FrobeniusEigenvalues.lean,: FrobeniusOperationsReduction
+AutomorphicRepComparison.V.FrobeniusReciprocity.ind0,theorem,Functoriality/Statements/AutomorphicForms/ConstantTerm/FrobeniusReciprocity.lean,: InducedModule.InducedModuleBasicProperties
+FiltrationCone.Stage.linearMap,def,GaussianModel/AbcAndZeta/Lift/DigitPoint/DigitFiltration.lean,: (κ → ZMod (k.2.p ^ k.1)) →+ κ' → ZMod (k.2.p ^ k.1) := (T.toMatrix'.map (k.2.toZModPow k.1)).toLin'.toAddMonoidHom
+FiltrationCone.Frobenius.weightedDigits_zero,theorem,GaussianModel/AbcAndZeta/Lift/DigitPoint/Periods.lean,: 𝐍 0 γ = 0
+IsDedekindDomain.HeightOneSpectrum.ideal_point,theorem,GaussianModel/AbcAndZeta/Lift/FiltrationCone/LocalPairing.lean,: 𝔭.point.ideal = 𝔭
+WittVanishing.JetScales.card_le_errorRatio,theorem,GaussianModel/AbcAndZeta/WittVanishing/FiltrationLiouville/Points.lean,: 1000 * Fintype.card (WittIndex dep) ≤ X.errorRatio
+DigitHeight.HeightScales.IsSmallSystem.card_le_W,theorem,GaussianModel/AbcAndZeta/WittVanishing/FractionHeight/Jets.lean,: Fintype.card ι ≤ S.W
+SmallInterpolants.card_variable_le,theorem,GaussianModel/AbcAndZeta/WittVanishing/Interpolant/Fractions.lean,: (Fintype.card P.Variable : ℝ) ≤ S.L ^ 5
+WittVanishing.PolynomialSystem.SolutionWithLevels.card_mul_mem,theorem,GaussianModel/AbcAndZeta/WittVanishing/OneDenominator/Induction.lean,: (Fintype.card ι * 3 : ℝ) ∈ Set.Icc 0 S.N
+WittVanishing.PolynomialSystem.card_wittIndex,theorem,GaussianModel/AbcAndZeta/WittVanishing/OneDenominator/SpecializedSolution.lean,: Fintype.card (WittIndex D.depth) = (D.s + 2) * Fintype.card ι * D.n
+WittVanishing.PolynomialSystem.SpecializedSolution.ConstantField,abbrev,GaussianModel/AbcAndZeta/WittVanishing/OneDenominator/SpecializedSolution.lean,: Type := AlgebraicClosure (ZMod Y.prime.p)
+Grand.Ample.Inner.Finer.cast,def,GaussianModel/AllRanks/Ample/RaisingModulus.lean,: ZMod N'.size →+* ZMod N.size := ZMod.castHom h.size _
+Grand.Ball.Gap.instCompactSpaceAngle,instance,GaussianModel/AllRanks/Ball/Gap/Characters.lean,: CompactSpace Angle := have : Fact (0 < 2 * Real.pi) := ⟨Real.two_pi_pos⟩; inferInstanceAs (CompactSpace (AddCircle _))
+Grand.Ball.Gap.Motion.Frame.haar,theorem,GaussianModel/AllRanks/Ball/Gap/Spread.lean,: IsHaarOn F.π.toAddMonoidHom.ker F.graph.m
+Grand.Twisted.phases,def,GaussianModel/AllRanks/Twisted/OscillatingProfiles.lean,: Measure Circle := .haarMeasure ⊤
+ArthurParameters.Change.Level.scale,def,GaussianModel/ArthurParameters/BaseChange/TestFunctions.lean,: ℝ≥0 := ρ.haarScalarFactor (S.push ν)
+ArthurParameters.Cartan.Weyl,def,GaussianModel/ArthurParameters/ChevalleyGroup/RootSystem.lean,: Type := C.realisation.weylGroup
+RamanujanBound.Variety.Map.IsFrobenius.finite_fixed,theorem,GaussianModel/Cohomology/Weil/FixedScheme.lean,: Φ.fixed.Finite
+RamanujanBound.Variety.Map.IsFrobenius.finite,theorem,GaussianModel/Cohomology/Weil/FrobeniusDegree.lean,: Φ.ring.Finite
+ModelCorollaries.Statement.SatoTateLaw.compactSpace_range,theorem,GaussianModel/Corollaries/SatoTate/Main.lean,: CompactSpace φ.range
+FiniteCoverTheory.DivisibilityMarkings.Poles.card_pos,theorem,GaussianModel/FiniteCovers/Algebraicity/FunctionWithPoles/PoleMarking.lean,: 0 < D.Q.card.val
+FiniteCoverTheory.DivisibilityMarkings.Roots.card_pos,theorem,GaussianModel/FiniteCovers/Algebraicity/FunctionWithPoles/Roots/NearlyPrimaryMarking.lean,: (0 : I.K) < Fintype.card X.G
+FiniteCoverTheory.FrobeniusIntegralMatrices.Box.Vec,abbrev,GaussianModel/FiniteCovers/Companions/Boxes/Defs.lean,:= (Fin B.M.D → ℤ) × (Fin B.s → ℤ_[ℓ])
+FiniteCoverTheory.FrobeniusIntegralMatrices.Box.shift_zero,theorem,GaussianModel/FiniteCovers/Companions/Boxes/MinimalWeightPrice.lean,: B.shift 0 0 = 0
+FiniteCoverTheory.FrobeniusIntegralMatrices.Virtual.Parts.is_one,theorem,GaussianModel/FiniteCovers/Companions/VirtualSystems/ComplexMultiplicities.lean,: S.BelongsToCentralElement χ 1
+FiniteCoverTheory.FrobeniusIntegralMatrices.Virtual.Parts.one_mem,theorem,GaussianModel/FiniteCovers/Companions/VirtualSystems/ComplexMultiplicities.lean,: 1 ∈ S.rat
+FiniteCoverTheory.FrobeniusIntegralMatrices.Virtual.Parts.inv_mem,theorem,GaussianModel/FiniteCovers/Companions/VirtualSystems/ComplexMultiplicities.lean,: (S.tr 1)⁻¹ ∈ S.rat
+FiniteCoverTheory.FrobeniusIntegralMatrices.IsVirtual.finite',theorem,GaussianModel/FiniteCovers/Companions/VirtualSystems/Main.lean,: FiniteDimensional ℚ_[ℓ] (SlidingFunctions.Systems.translates ⊤ χ)
+FiniteCoverTheory.Forms.frobenius_exists,theorem,GaussianModel/FiniteCovers/CuspForms/Frobenius.lean,: Statement.FrobeniusExists
+FiniteCoverTheory.Main.frobenius_exists,theorem,GaussianModel/FiniteCovers/MainTheoremPart01.lean,: FrobeniusExists
+FormsAsCovers.Cover.Link.chi,abbrev,GaussianModel/FormsAsCovers/Cover/RankOneComparison/NoCentralZero.lean,: DirichletCharacter ℂ 4 := ZMod.χ₄.ringHomComp (Int.castRingHom ℂ)
+GaussianFoundations.Laurent.Cover.isHaar_image,theorem,GaussianModel/Foundations/Laurent/GaloisGroup/HaarDistribution.lean,: (Y.image φ).IsHaar ↔ Y.IsHaar
+GaussianFoundations.Laurent.OpHom.IsGalois.constants,theorem,GaussianModel/Foundations/Laurent/GaloisGroup/OperatorGaloisTheory.lean,: φ.SameConstants
+Control.cast_eq,theorem,GaussianModel/Foundations/Motives/Digit/Variables.lean,{ω ω'} : (K.u ω : ZMod (ℓ ^ K.digits.card)) = K.u ω' ↔ EqOn ω ω' K.digits
+GaussianFoundations.Motives.Local.noSmall_unitary,theorem,GaussianModel/Foundations/Motives/Reductions/Tower.lean,{ι : Type} [Fintype ι] [DecidableEq ι] : NoSmallSubgroups (Matrix.unitaryGroup ι ℂ)
+SlidingFunctions.Tower.underlying_inertia,theorem,GaussianModel/Foundations/SlidingFunctions/Curves/Defs.lean,: T.old.inertia = T.inertia
+GaussianFoundations.SlidingFunctions.Elliptic.toPrime,def,GaussianModel/Foundations/SlidingFunctions/EllipticCurves/Example.lean,: HeightOneSpectrum (𝓞 ℚ) ≃ Nat.Primes := Rat.HeightOneSpectrum.primesEquiv
+GaussianFoundations.Theta.Similar.card_eq,theorem,GaussianModel/Foundations/Theta/Continuity.lean,: #X'.pts = #X.pts
+GaussianFoundations.Theta.Similar.card_unmarkedPoints_eq,theorem,GaussianModel/Foundations/Theta/Continuity.lean,: #X'.unmarkedPoints = #X.unmarkedPoints
+GaussianFoundations.Zeros.haar,def,GaussianModel/Foundations/Zeros/HarmonicAnalysis/Haar.lean,: Measure Z.ker := haarMeasure ⊤
+LanglandsGroupTheory.AnyScale.Similar.card_eq,theorem,GaussianModel/LanglandsGroup/Models/Scale/Theta/Continuity.lean,: #X'.pts = #X.pts
+LanglandsGroupTheory.AnyScale.Similar.card_admissible_eq,theorem,GaussianModel/LanglandsGroup/Models/Scale/Theta/Continuity.lean,: #X'.unmarkedPoints₃ = #X.unmarkedPoints₃
+Maass.HaarGroup.Level.continuous_hom,theorem,GaussianModel/MaassForms/Curve/Hom.lean,: Continuous l.hom
+Maass.HaarGroup.Level.surjective_hom,theorem,GaussianModel/MaassForms/Curve/Hom.lean,: Surjective l.hom
+Maass.HaarGroup.Level.proj_one,theorem,GaussianModel/MaassForms/Curve/Hom.lean,: l.proj 1 = 1
+Maass.HaarGroup.Level.scale_pos,theorem,GaussianModel/MaassForms/Curve/Hom.lean,: 0 < l.scale
+Maass.HaarGroup.Level.profile_zero,theorem,GaussianModel/MaassForms/Curve/Hom.lean,: l.profile 0 = 0
+Maass.HaarGroup.Level.profile_add,theorem,GaussianModel/MaassForms/Curve/Hom.lean,(ψ φ) : l.profile (ψ + φ) = l.profile ψ + l.profile φ
+Maass.HaarGroup.Level.Quotient.pull_zero,theorem,GaussianModel/MaassForms/Curve/Level.lean,: q.pull 0 = 0
+Maass.Curve.IsFunctionFieldOf.div_mono,theorem,GaussianModel/MaassForms/Curve/Slopes.lean,: Monotone W.div
+Maass.HardSubspace.card_pos,theorem,GaussianModel/MaassForms/HardSubspace/Scales/FlagDifferenceLaw.lean,: (0 : ℝ) < Nat.card ι
+Maass.Further.Relation.meromorphic_zeta,theorem,GaussianModel/MaassForms/RamanujanSelbergSatoTate/CharacterRelation/Progression.lean,: Meromorphic riemannZeta
+Maass.Legs.Box.Match.card_add,theorem,GaussianModel/MaassForms/TwoLegs/Boxes/BlockMatching.lean,: #Y.unmarkedPoints₂ + #X.support = #Y.pts
+QuaternionForms.Translations.Extends.compactSpace,theorem,GaussianModel/QuaternionForms/Cone/GaloisExtensionPlaces.lean,: CompactSpace q.ker
+QuaternionForms.Local.Fields.isCompact_inertia,theorem,GaussianModel/QuaternionForms/Ramification/LocalFields/Inertia.lean,: IsCompact (𝕀 : Set 𝕎)
+RamanujanBound.Cusp.Domain.measure,def,GaussianModel/Ramanujan/Automorphic/FundamentalDomain.lean,: Measure D.set := D.haar.comap Subtype.val
+RankTwoForms.Planes.Depths,abbrev,GaussianModel/RankTwo/Planes/Directions.lean,: Type := HeightOneSpectrum FldInt →₀ ℝ
+RankTwoForms.Integers.Frobenius.Setting.disjoint,theorem,GaussianModel/RankTwo/SecondReduction/Frobenius/AuxiliaryVariables.lean,: Disjoint S.P.sites (S.C.sites ∪ S.Z.sites) ∧ Disjoint S.C.sites S.Z.sites ∧ Disjoint (S.P.sites ∪ S.C.sites ∪ S.Z.sites) (S.lines ∪ S.sources) ∧ Disjoint S.lines S.sources
+RankTwoForms.Integers.Frobenius.Setting.tendsto_,theorem,GaussianModel/RankTwo/SecondReduction/Frobenius/AuxiliaryVariables.lean,κ : Tendsto S.κ S.𝒰 (𝓝 0)
+RankTwoForms.Integers.Frobenius.Setting.jetQ,abbrev,GaussianModel/RankTwo/SecondReduction/Frobenius/AuxiliaryVariables.lean,:= S.jet S.Q
+RankTwoForms.Integers.Frobenius.Setting.nonempty_rig,theorem,GaussianModel/RankTwo/SecondReduction/Frobenius/AuxiliaryVariables.lean,: Nonempty S.Rig
+RankTwoForms.Integers.Frobenius.Setting.Rig.all,abbrev,GaussianModel/RankTwo/SecondReduction/Frobenius/AuxiliaryVariables.lean,:= S.P.sites ∪ S.C.sites ∪ S.Z.sites ∪ G.sites
+RankTwoForms.Integers.Frobenius.Band.n,def,GaussianModel/RankTwo/SecondReduction/Frobenius/MatrixEquation.lean,:= B.L + B.γ + B.e
+RankTwoForms.Integers.Frobenius.Band.n_eq,theorem,GaussianModel/RankTwo/SecondReduction/Frobenius/MatrixEquation.lean,: B.n = B.L + B.γ + B.e
+RankTwoForms.Integers.Frobenius.Huge.HasValue.one,theorem,GaussianModel/RankTwo/SecondReduction/Frobenius/MatrixValues.lean,: H.HasValue (fun _ => 1) 1
+RankTwoForms.Integers.Frobenius.Band.loss,def,GaussianModel/RankTwo/SecondReduction/Frobenius/NearlyIntegral.lean,:= B.γ + 5 * B.e + 2
+RankTwoForms.Integers.Frobenius.Setting.half,abbrev,GaussianModel/RankTwo/SecondReduction/Frobenius/ReductionToOrdinary.lean,:= S.jet (fun _ => S.Z) 0 (1 / 2)
+RankTwoForms.Integers.Frobenius.Factor.width,def,GaussianModel/RankTwo/SecondReduction/Frobenius/TensorFactors.lean,": Width τ := ⟨_, F.pos, F.small.poly, F.tendsto⟩"
+RankTwoForms.Integers.Frobenius.Band.Thin.e_le,theorem,GaussianModel/RankTwo/SecondReduction/Frobenius/ThinBands.lean,: 27 * B.e ≤ B.γ
+RankTwoForms.Integers.Frobenius.Setting.Variable.zeta,theorem,GaussianModel/RankTwo/SecondReduction/Frobenius/VariableSubstitution.lean,: S.Variable S.zeta
+SteinbergForms.Abelian.QPlace.exists_frobenius,theorem,GaussianModel/SteinbergForms/AbelianVarieties/Reduction/Place.lean,": ∃ σ, P.Frobenius 1 σ"
+SteinbergForms.Deform.Shell.Frobenius.one_lt_q,theorem,GaussianModel/SteinbergForms/Deformation/Shells/FrobeniusKernels.lean,: 1 < S.q
+SteinbergForms.Cartan.SU,def,GaussianModel/SteinbergForms/Model/CartanDecomposition.lean,: Subgroup (SpecialLinearGroup ι ℂ) := (unitaryGroup ι ℂ).units.comap SpecialLinearGroup.toGL
+SteinbergForms.Functions.Comparison.isGalois,theorem,GaussianModel/SteinbergForms/Model/RationalStructure.lean,: C.side.IsGalois
+AutomorphicGLn.Converse.Frobenius.TranslationCombination,abbrev,GaussianModel/SteinbergRankThree/Automorphic/GL3/ConverseTheorem/FrobeniusIdentity/Translations.lean,:= AddMonoidAlgebra ℂ ℝ
+SteinbergRankThree.Frobenius.symm,def,GaussianModel/SteinbergRankThree/Frobenius/HeckePolynomialRoot.lean,"(α : Fin 3 → ℂ) : Fin 4 → ℂ := ![1, α 0 + α 1 + α 2, α 0 * α 1 + α 0 * α 2 + α 1 * α 2, α 0 * α 1 * α 2]"
+SteinbergRankThree.Frobenius.Prime.order_one,theorem,GaussianModel/SteinbergRankThree/Frobenius/Lattices/Defs.lean,: x.order 1 = 0
+SteinbergRankThree.Frobenius.Prime.pair_S,theorem,GaussianModel/SteinbergRankThree/Frobenius/LocalAction.lean,: x.pair x.unif.S = x.S⁻¹
+SteinbergRankThree.Gauss.hasLinks,theorem,GaussianModel/SteinbergRankThree/GaussPoints/Main.lean,: Frobenius.Radius.HasLinks 𝓜
+SteinbergRankThree.Isogeny.Limit.Planes.Surface.card_lines,theorem,GaussianModel/SteinbergRankThree/LineBundles/Isogeny/LimitSheaf/SurfaceCount/LineCodimensionCost.lean,(κ) : #(X.lines κ) ≤ 7 * X.T
+SteinbergRankThree.Isogeny.Limit.Planes.Surface.card_Y,theorem,GaussianModel/SteinbergRankThree/LineBundles/Isogeny/LimitSheaf/SurfaceCount/LineCodimensionCost.lean,: #X.p.Y ≤ X.T
+SteinbergRankThree.Isogeny.Limit.Planes.Surface.card_Z,theorem,GaussianModel/SteinbergRankThree/LineBundles/Isogeny/LimitSheaf/SurfaceCount/LineCodimensionCost.lean,: #X.p.Z ≤ X.T
+GaussianTensorProducts.Statement.Primes,abbrev,GaussianModel/TensorProducts/Statement.lean,:= HeightOneSpectrum (𝓞 ℚ)
+theorem2,theorem,GaussianModel/Varieties/PointCounts/Main.lean,: FrobeniusCountsPoints acts.theorem1
+ShtukaTheory.Abelian.WeightOne.compactSpace_H,instance,Motives/AbelianVarieties/Shtukas/Abelian/ReferenceVariety/RepresentationOrder.lean,: CompactSpace V.H := isCompact_iff_compactSpace.1 (V.H.isClosed_of_isOpen V.isOpen).isCompact
+ShtukaTheory.Chart.Forms.card_chain,theorem,Motives/AbelianVarieties/Shtukas/Chart/NakayamaGroups.lean,: Nat.card (P.chain 0) = Nat.card (P.chain P.m) * Nat.card (P.E 0) ^ Fintype.card κ
+PCurvatureTheory.Hull.Thin.Similar.card_eq,theorem,PCurvature/Hull/Unit/Code/Near.lean,: #X'.pts = #X.pts
+ReciprocityAllWeights.EtaleCohomologyOfVarieties.Constancy.isGalois,theorem,Reciprocity/AllWeights/EtaleCohomology/KisinLocalConstancy/PointNumberField.lean,: @IsGalois ℚ _ (AlgebraicClosure ℚ) _ DivisionRing.toRatAlgebra
+FontaineMazurTheory.Character.Euler.residueDegree,def,Reciprocity/FontaineMazur/Character/Reduction/NumberField.lean,: ℕ := 𝔭.asIdeal.inertiaDeg ℤ
+absNorm_rat,theorem,Reciprocity/FontaineMazur/Comparison/EulerFactors/Examples.lean,(𝔭 : HeightOneSpectrum (𝓞 ℚ)) : Ideal.absNorm 𝔭.asIdeal = natGenerator 𝔭
+FontaineMazurTheory.Transfer.Plane.seed,def,Reciprocity/FontaineMazur/JetTransfer/Pencil/Defs.lean,: SampleSpace → Fin 2 → ZMod ℓ := uniformVariable _
+card_blocks,theorem,Reciprocity/FontaineMazur/LinearSystem/MinimalHeight/SubquotientTensor.lean,: (Fintype.card ν : ℝ) = Fintype.card μ * Fintype.card κ
+Block.card_roots,theorem,Reciprocity/FontaineMazur/Local/Parameters/BlockEulerFactor.lean,: a.roots.card = Fintype.card a.ι
+FontaineMazurTheory.Placement.alphabet,def,Reciprocity/FontaineMazur/Registers/Placement.lean,": ℕ+ := ⟨Nat.card Ω, Nat.card_pos⟩"
+FontaineMazurTheory.Traces.Digits.card_set,theorem,Reciprocity/FontaineMazur/Traces/Digits.lean,: Nat.card S.set = ℓ ^ S.k
+SemistableCompatibility.FiltrationLubinTateAssembly.decompositionTowerExists_holds,theorem,Reciprocity/RegularWeight/Assembly/Reciprocity/ConstantLabelWeights.lean,: T.DecompositionTowerExists
+RegularReciprocity.RamifiedCyclicExtension.fldP,theorem,Reciprocity/RegularWeight/Assembly/Reciprocity/LocalGlobalAtP02.lean,: SemisimpleCompatibilityAtP.ExistsCMFieldInverseFrobenius
+IntegralDuality.hkNil,theorem,Reciprocity/RegularWeight/AutomorphicForms/CohomologyVanishing/HeckeNilpotence.lean,: Classicality.T.HeckeResiduallyFiniteField
+AutomorphicCohomology.IntegralHermitianFactorization.card_IH,theorem,Reciprocity/RegularWeight/AutomorphicForms/QuasiSplitUnitary/HermitianSplitting.lean,: Fintype.card (EvenUnitaryIndex Rank.r) = 2 * Rank.r
+WeightedShifting.RootOfUnityCharacter.sq_zero,theorem,Reciprocity/RegularWeight/ClassFieldTheory/RayClassCharacters/IdeleCharacterExtension.lean,(l₂ : ℕ) : ((l₂ : ZMod (l₂ ^ 2)) * l₂) = 0
+sdCC_of,theorem,Reciprocity/RegularWeight/ClassFieldTheory/RayClassCharacters/ScalarMatrices.lean,(hS : BlockDeterminantSmall) : BlockProductCloseToFrobeniusDet
+FramedDeformation.LocalCyclotomicFrobenius.loFrob_holds,theorem,Reciprocity/RegularWeight/GaloisRepresentations/DeformationPaths/RealPlaceTangentBound.lean,: LoFrob
+FramedDeformation.LocalCyclotomicFrobenius.loEps_holds,theorem,Reciprocity/RegularWeight/GaloisRepresentations/DeformationPaths/RealPlaceTangentBound.lean,: LoEps
+SemistableCompatibility.FrobeniusDegree.degEq,theorem,Reciprocity/RegularWeight/GaloisRepresentations/RefinementsAtP/FrobeniusFlags.lean,: LocalGlobalCompatOfFlag.DegEq
+RegularReciprocity.PowerSumMultiset.fFrob,theorem,Reciprocity/RegularWeight/GaloisRepresentations/Semisimple/PowerSums.lean,: ResidueDegreeFrobeniusLaws
+Classicality.FrobeniusSequenceUnitNorms.frobeniusEigenvaluesNormOne_holds,theorem,Reciprocity/RegularWeight/GaloisRepresentations/TorsionLimits/FrobeniusSequences.lean,: FrobeniusEigenvaluesNormOne
+EichlerShimuraIwahori.CosetCount.card_rep,theorem,Reciprocity/RegularWeight/HeckeAlgebras/DoubleCosets/KernelConvolution.lean,: Fintype.card (↥L.rep) = L.q
+EichlerShimuraIwahori.HeckeQuadraticCount.card_rep,theorem,Reciprocity/RegularWeight/HeckeAlgebras/IwahoriHecke/RelationsAndIntertwiners.lean,: Fintype.card L.rep = L.q
+Classicality.FrobeniusComplexConjugation.frConj_holds,theorem,Reciprocity/RegularWeight/HeckeAlgebras/SatakeValues/PointAtConstants.lean,: GenericElementEnumeration.FrConj
+PhiModuleTheory.LocalDatumConstruction.card_emb,lemma,Reciprocity/RegularWeight/LinearAlgebra/Matrices/TriangularModMaximalIdeal.lean,: letI
+IwahoriModel.ModuliPoints.FrobeniusClosedPointReduction.lz,theorem,Reciprocity/RegularWeight/ModuliSpaces/Correspondences/MultiplierClosed.lean,: (c.L.l : c.κ) = 0
+IwahoriModel.IsogenyCorrespondence.Done.frobeniusRadicial_holds,theorem,Reciprocity/RegularWeight/ModuliSpaces/Correspondences/MultiplierClosed.lean,: FrobeniusRadicial
+UnitaryVanishing.ExtremalWordCells.card_maxWord,theorem,Reciprocity/RegularWeight/ModuliSpaces/IwahoriModels/BaseSchemes.lean,: wA.card = Rank.r
+UnitaryVanishing.ExtremalWordCells.card_minWord,theorem,Reciprocity/RegularWeight/ModuliSpaces/IwahoriModels/BaseSchemes.lean,: wB.card = Rank.r
+IwahoriModel.BaseChangeTwist.exists_actionBaseChange_frobeniusTwist,theorem,Reciprocity/RegularWeight/ModuliSpaces/PELModuli/HodgeBundleFrames.lean,: type_of% (@IwahoriModel.FrobeniusTwistComposition.exists_actionBaseChange_twist _)
+IwahoriModel.LocDone.frobenius_twist_calculus,theorem,Reciprocity/RegularWeight/ModuliSpaces/PELModuli/ObjectsAtPoints.lean,: FrobeniusAtPlaceCalculus
+IwahoriModel.LocDone.frobenius_twist_over_field,theorem,Reciprocity/RegularWeight/ModuliSpaces/PELModuli/ObjectsAtPoints.lean,: FrobeniusAtPlaceRecognition
+LocalCorrespondence.Fin0.dw2,theorem,Reciprocity/RegularWeight/PadicGroups/LocalLanglands/FiniteExtensions.lean,: FrobeniusComparison
+WeilDeligneDictionary.Fin1.pEps,theorem,Reciprocity/RegularWeight/PadicGroups/LocalLanglands/InductionAndRestriction.lean,: EpsilonDetFrobeniusIndependence
+EichlerShimuraIwahori.ResidueFrobeniusPower.toO_local,instance,Reciprocity/RegularWeight/PadicHodgeTheory/CrystallineClasses/FrobeniusSemilinear.lean,: IsLocalHom v.toO := Localization.isLocalHom_localRingHom _ _ _ v.ov
+PhiModuleTheory.C.FrobeniusOperatorContinuity.frob_uniformizer_zpow,theorem,Reciprocity/RegularWeight/PadicHodgeTheory/PhiModules/DiagonalDominance.lean,: Units.map (A.fa : A.B →* A.B1) A.π = Units.map (A.a1 : A.B →* A.B1) A.π
+PhiModuleTheory.C.FrobeniusOperatorContinuity.power_zero_eq_one,theorem,Reciprocity/RegularWeight/PadicHodgeTheory/PhiModules/DiagonalDominance.lean,: A.pw 0 = 1
+PhiModuleTheory.C.FrobeniusOperatorContinuity.continuousA1,theorem,Reciprocity/RegularWeight/PadicHodgeTheory/PhiModules/DiagonalDominance.lean,: Continuous A.a1
+PhiModuleTheory.C.FrobeniusOperatorContinuity.continuousA2,theorem,Reciprocity/RegularWeight/PadicHodgeTheory/PhiModules/DiagonalDominance.lean,: Continuous A.a2
+PhiModuleTheory.C.FrobeniusPowerTerms.contA1,theorem,Reciprocity/RegularWeight/PadicHodgeTheory/PhiModules/FrobeniusPowerSums.lean,: Continuous A.a1
+PhiModuleTheory.C.FrobeniusPowerTerms.continuous_annulus_frob,theorem,Reciprocity/RegularWeight/PadicHodgeTheory/PhiModules/FrobeniusPowerSums.lean,: Continuous A.fa
+PhiModuleTheory.C.FrobeniusPowerTerms.frob_uniformizer_zpow,theorem,Reciprocity/RegularWeight/PadicHodgeTheory/PhiModules/FrobeniusPowerSums.lean,(l : ℤ) : A.fa ((A.π ^ l : A.Bˣ) : A.B) = A.a1 ((A.π ^ l : A.Bˣ) : A.B)
+PhiModuleTheory.C.FrobeniusEquivalence.contA1,theorem,Reciprocity/RegularWeight/PadicHodgeTheory/PhiModules/MorphismsSectionsBaseChange.lean,: Continuous A.a1
+PhiModuleTheory.C.FrobeniusEquivalence.continuous_annulus_frob,theorem,Reciprocity/RegularWeight/PadicHodgeTheory/PhiModules/MorphismsSectionsBaseChange.lean,: Continuous A.fa
+PhiModuleTheory.C.FrobeniusEquivalence.frob_uniformizer_zpow,theorem,Reciprocity/RegularWeight/PadicHodgeTheory/PhiModules/MorphismsSectionsBaseChange.lean,(l : ℤ) : A.fa ((A.π ^ l : A.Bˣ) : A.B) = A.a1 ((A.π ^ l : A.Bˣ) : A.B)
+PhiModuleTheory.C.AdjoinRootFrobenius.pi2,def,Reciprocity/RegularWeight/PadicHodgeTheory/PhiModules/RootExtension.lean,: A.B2ˣ := Units.map (A.a2 : A.B →* A.B2) A.π
+AutomorphicCohomology.FrobeniusReciprocityComplex.complexFrobeniusReciprocity_holds,theorem,Reciprocity/RegularWeight/RealGroups/ComplexPlace/MatrixCoefficients.lean,: ComplexFrobeniusReciprocity
+SectionsAndComplements.Close.Gr.Two.Tied._root_.SectionsAndComplements.Close.Gr.Two.frobeniusClasses_criterion,theorem,Results/AllFields/LanglandsGroupUniqueness/FrobeniusClassesCriterion.lean,: FrobeniusClassesCriterion
+MainClauses.AbelianCuspForms.FrobeniusTraceField.AlgebraicNumbersComplex,abbrev,Results/Clauses/AbelianVarieties/TateModules/FrobeniusTraceField.lean,: Type := algebraicClosure ℚ ℂ
+MainClauses.ArithmeticGeometry.FunctorialOperations.Model.compactSpace,theorem,Results/Clauses/AutomorphicForms/Functoriality/ParameterModelLinearAlgebra.lean,: CompactSpace SU2
+frobeniusSemisimpleDirectSum_holds,theorem,Results/Clauses/AutomorphicForms/IsobaricReciprocity/BrauerNesbitt.lean,: FrobeniusSemisimpleDirectSum
+exists_haar_special,theorem,Results/Clauses/AutomorphicForms/JointSatoTate/GL2Laws.lean,": ∃ ν : Measure (specialUnitaryGroup (Fin 2) ℂ), ν.IsHaarMeasure ∧ IsProbabilityMeasure ν"
+Collection.EigenvalueOneQuarter.frobenius_exists,theorem,Results/Fronts/EigenvalueOneQuarter.lean,: _root_.FiniteCoverTheory.Statement.FrobeniusExists
+Collection.TransferMainTheorems.semisimple,theorem,Results/Fronts/TransfersAndConsequences.lean,: ReciprocityAllWeights.FrobeniusSemisimplicity₂.FrobeniusSemisimplicity ∧ ReciprocityAllWeights.FrobeniusSemisimplicity₂.ForTateTwists ∧ ReciprocityAllWeights.FrobeniusSemisimplicity₂.StrongCompatibility ∧ ReciprocityAllWeights.FrobeniusSemisimplicity₂.StrongIndependence
+ZilberPinkModularCurves.J.InvariantsDetermineLattice.alpha_beta,theorem,ZilberPink/ModularCurves/JInvariant/LatticeJInvariant.lean,: (60 * (2 * riemannZeta 4)) ^ 3 = 27 * (140 * (2 * riemannZeta 6)) ^ 2 ∧ 140 * (2 * riemannZeta 6) ≠ 0
